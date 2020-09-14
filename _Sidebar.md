@@ -1,3 +1,8 @@
+| [![en](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](Home) | [![es](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/es.png)](https://github.com/diegodlh/jamulus-es/wiki/Home) |
+|---|---|
+
+***
+
 ## Client
 
 > #### [Getting Started](Getting-Started)	

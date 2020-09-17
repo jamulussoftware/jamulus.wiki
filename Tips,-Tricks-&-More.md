@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Tips,-Tricks-&-More) )
+
 [Home](Home) \> Tips, Tricks & More
 
 ##  Learning about remote band rehearsing

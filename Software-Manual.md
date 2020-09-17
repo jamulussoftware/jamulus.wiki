@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Software-Manual) )
+
 [Home](Home) \> Using Jamulus: You're outdated
 
 ***

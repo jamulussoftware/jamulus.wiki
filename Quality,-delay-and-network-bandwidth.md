@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Quality,-delay-and-network-bandwidth) )
+
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Network requirements
 
 # Audio bandwidth

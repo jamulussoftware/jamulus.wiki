@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Running-a-Private-Server) )
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Running a Private Server
 
 **_Please ensure you have read the [server overview](Running-a-Server)_** 

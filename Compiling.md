@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Compiling) )
+
 [Home](Home) \> Compiling (for geeks and Linux users)
 
 

@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Jamulus-in-the-Cloud) )
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Jamulus in the Cloud
 
 Jamulus user [skrul](https://sourceforge.net/u/skrulx/profile/) has put up some public EC2 AMIs of Ubuntu 18.04 running Jamulus. 

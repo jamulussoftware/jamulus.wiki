@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Installation-for-Macintosh) )
+
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Macintosh installation
 
 1. [Download the latest version](https://sourceforge.net/projects/llcon/files/)

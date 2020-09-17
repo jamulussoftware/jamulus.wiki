@@ -1,4 +1,4 @@
-( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Server-Linux) )
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Server---Linux) )
 
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Linux
 

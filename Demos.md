@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Demos) )
+
 [Home](Home) \> Examples of Use
 
 ### Here's some examples of Jamulus being used in the real world

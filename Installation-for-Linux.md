@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Installation-for-Linux) )
+
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Linux installation
 
 **Right now, we don't have any official packages available for Jamulus, but compiling the sources is quite easy.**

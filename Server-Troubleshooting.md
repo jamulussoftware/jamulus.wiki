@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Server-Troubleshooting) )
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Troubleshooting FAQ
 
 # Servers - Public

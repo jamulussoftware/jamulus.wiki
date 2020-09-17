@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Client-Troubleshooting) )
+
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Troubleshooting FAQ
 
 _We are currently compiling a list of common problems and solutions._

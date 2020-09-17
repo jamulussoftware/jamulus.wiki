@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Server---Raspberry-Pi) )
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Raspberry Pi
 
 **_Please ensure you have read the [server overview](Running-a-Server)_**

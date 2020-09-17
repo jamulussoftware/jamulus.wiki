@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Hardware-Setup) )
+
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Hardware
 
 **For the Jamulus software to run stable it is recommended to use a PC with at least 1.5GHz CPU frequency.**

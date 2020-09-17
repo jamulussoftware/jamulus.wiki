@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Server---Mac) )
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Installing on Mac
 
 # As of Jamulus 3.5.4 THIS PAGE IS OUT OF DATE. 

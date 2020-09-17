@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Running-a-Server) )
+
 [Home](Home) \> Running a Server
 
 # Do I need to run a server to use Jamulus?

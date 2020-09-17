@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Central-Servers) )
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
 
 As of May 2020, in order to minimise the problem of exceeding the server limit, we have created genre-based Central Servers (each with a current limit of 150 servers). 

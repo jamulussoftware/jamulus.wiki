@@ -15,9 +15,10 @@
 
 First of all **close all applications** (especially those which could access your soundcard like your browser) to minimize conflicts. If you’re using the ASIO4All driver, make sure only the **correct inputs/outputs** in its control panel **are switched on**. To change them, _open Jamulus's settings_, go to _"ASIO Settings"_, enable _advanced view_ (click the tool icon on the bottom right) and open your soundcard inputs by clicking the _plus icon_ next to the soundcard name. Next _enable/disable the correct inputs/outputs_.
 
-You may need to experiment a bit to find the right ones since every computer is a bit different. Do this while you're connected to a server to hear your instrument or voice.
+You may need to experiment a bit to find the right ones since every computer is a bit different. Do this while you're connected to a server to hear your instrument or voice and check if everything is correctly setup.
 
-If nothing works, try to restart Jamulus or your PC. Enabled and accessable inputs/outputs show a lit up button and a play button. If you see a red cross or a yellow symbol, you might need to close other applications. More info about how to configure ASIO4All can be found in the ASIO4All manual. This can most likely be found on your desktop or in the folder where the ASIO4All binary is installed (usually C:\Program Files (x86)\ASIO4ALL v2\).
+If nothing works, try to restart Jamulus and/or your PC.
+Enabled and accessable inputs/outputs show a lit up on/off button and a play button. If you see a red cross or a yellow symbol, you might need to close other applications. More info about how to configure ASIO4All can be found in the ASIO4All manual. This can most likely be found on your desktop or in the folder where the ASIO4All binary is installed (usually `C:\Program Files (x86)\ASIO4ALL v2\`).
 
 ***
 

@@ -1,3 +1,5 @@
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Choosing-a-Server-Type) )
+
 [Home](Home) \> [Running a Server](Running-a-Server) \> Server Types
 
 **You can run your server in one of three "modes" (either at home or on a 3rd party host):**

@@ -1,4 +1,6 @@
-[Home](Home) \> Privacy Stastement
+( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Privacy-Statement) )
+
+[Home](Home) \> Privacy Statement
 
 ### Use of Profile Information
 

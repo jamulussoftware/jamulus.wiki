@@ -8,7 +8,7 @@
 
 3. If you get a warning notice, click on "More info" and "Run anyway" to install Jamulus. 
 
-4. When you're done, have a look at how to setup ASIO4All (scroll down) if you you're using that, and [Hardware Setup](Hardware-Setup).
+4. When you're done, have a look at how to setup ASIO4All (scroll down) if you you're using that, and afterwards at [Hardware Setup](Hardware-Setup).
 
 You can also [compile your own binary](Compiling) if you feel so inclined. 
 

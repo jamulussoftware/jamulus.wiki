@@ -8,7 +8,7 @@
 
 1. Double-click the `.dmg` file to open it. It will unpack and you will see two files (Jamulus client and server): drag them to your Applications folder.
 
-1. Now you should be able to use Jamulus just like any other application. 
+1. Now you should be able to use Jamulus just like any other application. If you see a message which tells you that Jamulus can't be opened because the developer can't be verified, read on.
 
 1. You can remove the folder in the Downloads directory containing the `.dmg` and eject the "Jamulus" drive on your desktop. They are no longer needed.
 

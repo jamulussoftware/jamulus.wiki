@@ -5,7 +5,7 @@
 **You can run your server in one of three "modes" (either at home or on a 3rd party host):**
 
 ### Public
-Your server will be listed in the central server list that clients use by default. Musicians can then discover and connect to your server. 
+Your server will be listed in the [central server](Central-servers) list that clients use by default. Musicians can then discover and connect to your server. 
 
 ![PublicServer](https://user-images.githubusercontent.com/4561747/79310856-7e0b2100-7ef4-11ea-9511-b2e3339cab6f.png)
 

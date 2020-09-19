@@ -10,7 +10,7 @@
 
 4. When you're done, have a look at how to setup ASIO4All (scroll down) if you you're using that, and [Hardware Setup](Hardware-Setup).
 
-You can also [compile your own binary](Compiling) if you feel inclined. 
+You can also [compile your own binary](Compiling) if you feel so inclined. 
 
 ## Setting up ASIO4All
 *ASIO4All is not recommended if your audio interface provides its own ASIO driver, since that might have better latency.*

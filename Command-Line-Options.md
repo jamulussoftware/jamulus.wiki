@@ -23,9 +23,9 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -c |--connect        | Connect to given server address on startup, format `address[:port]` | (client only) |
 |    -d |--discononquit   | Disconnect all clients on quit | (server only) |
 |    -e |--centralserver  | Makes the server public. | (server only) [See note](Choosing-a-Server-Type#public). |
-|    -f |--listfilter     | Whitelist given IPs to register on serverlist of this server. | (server only) [See note](Choosing-a-Server-Type#central). |
+|    -f |--listfilter     | Whitelist given IPs to register on serverlist of this server. | (central server only) [See note](Choosing-a-Server-Type#central). |
 |    -F |--fastupdate     | Use 64 samples frame size mode. Requires fast CPU to avoid dropouts, and more bandwidth if clients also connect with "Enable Small Network Buffers" option. | (server only) |
-|    -g |--pingservers    | Ping servers in list to keep NAT port open | (central server only) |
+|    -g |--pingservers    | Ping servers in list to keep NAT port open | (central server only) (And [see this note](Running-a-Private-Server#footnote-for-geeks) for why) |
 | -h,-? |--help           | This help text | (client and server) |
 |    -i |--inifile        | Initialization file name | (client (always) and server (with GUI)) |
 |    -j |--nojackconnect  | Disable auto Jack connections | (client only) |
@@ -34,13 +34,9 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -m |--htmlstatus     | Enable HTML status file, set file name | (server only) |
 |    -M |--mutestream     | Starts Jamulus in muted state | (client only) |
 |    -n |--nogui          | Disable GUI | (client and server) |
-|    -o |--serverinfo     | Server location details in the format (see also [QLocale](https://doc.qt.io/qt-5/qlocale.html#Country-enum)): | (first for any server; additional for central server only.) [See note](Choosing-a-Server-Type#central) |
-|       |                 |  `[name];[city];[[country as QLocale ID]]; ...` | |
-|       |                 |  `[server1 address];[server1 name];[server1 city];[server1 country as QLocale ID]; ...` | |
-|       |                 |  `[server2 address]; ...` | |
+|    -o |--serverinfo     | Server location details in the format (see also [QLocale](https://doc.qt.io/qt-5/qlocale.html#Country-enum)): <br/>`[name];[city];[[country as QLocale ID]]; ...` <br/>`[server1 address];[server1 name];[server1 city];[server1 country as QLocale ID]; ...` <br/>`[server2 address]; ...` | (first for any server; additional for central server only - [see note](Choosing-a-Server-Type#central).) |
 |    -p |--port           | Local UDP port number. Default is 22124 | (server only) |
-|    -R |--recording      | Include a writable path where the files should be stored (in quotes if appropriate). |(server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
-|       |                 | Recording stops when server stops (last person leaves). If the server receives a `SIGUSR1` signal during a recording, it will start a new recording. If the server receives a `SIGUSR2` signal, it will toggle recording enabled on/off. There are equivalent GUI controls. | |
+|    -R |--recording      | Include a writable path where the files should be stored (in quotes if appropriate). <br/>Recording stops when server stops (last person leaves). <br/>If the server receives a `SIGUSR1` signal during a recording, it will start a new recording. <br/>If the server receives a `SIGUSR2` signal, it will toggle recording enabled on/off. <br/>There are equivalent GUI controls. | (server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
 |       | --norecord      | Start recorder with recording disabled (3.5.11+) | (server only) |
 |    -s |--server         | Start in server mode | (server only) [See note](Choosing-a-Server-Type) |
 |    -t |--notranslation  | Disable translations | (client and server) |

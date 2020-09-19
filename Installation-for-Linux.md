@@ -2,7 +2,7 @@
 
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Linux installation
 
-**Right now, we don't have any official packages available for Jamulus, but compiling the sources is quite easy.**
+**Right now, we don't provide official packages for Jamulus, but compiling the sources is quite easy. You can also have a look at #223 to see if your distribution provides a package**
 
 ## Get Jamulus
 

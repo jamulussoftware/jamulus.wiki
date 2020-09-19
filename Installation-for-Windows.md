@@ -24,7 +24,8 @@ You may need to experiment a bit to find the right ones since every computer is 
 4. Open your soundcard inputs by clicking the _plus icon_ next to the soundcard name. 
 5. Now enable/disable the correct inputs/outputs
 
-Many internal sound cards are named Realtek High Definition Audio, Conexant,... headphones and loudspeakers are often labeled as output and microphones are often labeled as inputs.
+Many internal sound cards are named Realtek High Definition Audio, Conexant or similar. 
+Headphones and speakers are often labeled as output and microphones as inputs.
 
 If nothing works, try to restart Jamulus and/or your PC.
 Enabled and accessible inputs/outputs show a lit up on/off button and a play button. If you see a red cross or a yellow symbol, you might need to close other applications. More info about how to configure ASIO4All can be found in the ASIO4All manual. This can most likely be found on your desktop or in the folder where the ASIO4All binary is installed (usually `C:\Program Files (x86)\ASIO4ALL v2\`).

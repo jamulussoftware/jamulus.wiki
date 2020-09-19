@@ -18,11 +18,13 @@ You can also [compile your own binary](Compiling) if you feel so inclined.
 First of all **close all applications** (especially those which could access your soundcard like your browser) to minimize conflicts. Now make sure that only the **correct inputs/outputs** in its control panel **are switched on**. 
 You may need to experiment a bit to find the right ones since every computer is a bit different. Do this while you're connected to a server to hear your instrument or voice and check if everything is correctly setup.
 
-1. _Open Jamulus's settings_
+1. Open Jamulus's settings
 2. Go to _"ASIO Settings"_
 3. Enable _advanced view_ in ASIO4All (click the tool icon on the bottom right)
 4. Open your soundcard inputs by clicking the _plus icon_ next to the soundcard name. 
-5. Now _enable/disable the correct inputs/outputs_
+5. Now enable/disable the correct inputs/outputs
+
+Many internal sound cards are named Realtek High Definition Audio, Conexant,... headphones and loudspeakers are often labeled as output and microphones are often labeled as inputs.
 
 If nothing works, try to restart Jamulus and/or your PC.
 Enabled and accessible inputs/outputs show a lit up on/off button and a play button. If you see a red cross or a yellow symbol, you might need to close other applications. More info about how to configure ASIO4All can be found in the ASIO4All manual. This can most likely be found on your desktop or in the folder where the ASIO4All binary is installed (usually `C:\Program Files (x86)\ASIO4ALL v2\`).

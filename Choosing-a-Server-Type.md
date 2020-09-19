@@ -40,8 +40,17 @@ When running without the GUI ("headless"), the following would configure a priva
 (See also  [Command Line Options](Command-Line-Options))
 
 ### Central
-A type of public server (configured with `--pingservers --centralserver localhost`) for which musicians must enter the address in their client’s "Custom Central Server" settings field. They will then see a Connection Setup list which is managed by your central server. Server operators can also register with your server so their servers can show up in your list. Configuring your server as a Central Server need only be done under special circumstances (e.g. for online events or musical associations). Most people can ignore this type. If you want to control which servers can register with your central server, you can enable a whitelist with the command line Option `-f`. See the [command line options page](Command-Line-Options) for further information about this feature.
+Configuring your server as a Central Server need only be done under special circumstances (e.g. for online events or musical associations). Most people can ignore this type.
 
+To view servers listed by a custom central server, musicians must enter the address in their client’s "Custom Central Server" settings field.  Musicians using a custom central server will then see a Connection Setup list which is managed by that central server.
+
+Server operators can also register with your custom central server so their servers can show up in your server list by setting it as their `--centralserver` option.
+
+To run a server as a central server, it should be configured with `--centralserver localhost` instead of any other value.  Generally also add `--pingservers`.
+
+If you want to control which servers can register with your central server, you can enable a whitelist with the command line Option `--listfilter`. See the [command line options page](Command-Line-Options) for further information about this feature.
+
+If there are always certain hosts you want to list (whether they're actually online and registered or not), this can be done with the extended `--serverinfo` value, with the additional entries being the fixed values. See the [command line options page](Command-Line-Options) for further information about this feature.
 ***
 
 See also [Command Line Options](Command-Line-Options) for other parameters you can set.

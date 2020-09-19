@@ -4,11 +4,13 @@
 
 1. Download and install an ASIO Driver. It is recommended to use a sound card with a native ASIO driver, or install [this free ASIO driver](http://www.asio4all.org) **before** installing Jamulus.
 
-2. **Afterwards [download and run the Jamulus Windows installer](https://sourceforge.net/projects/llcon/files/)** (or [compile Jamulus yourself](Compiling) if you feel inclined). 
+2. **Afterwards [download and run the Jamulus Windows installer](https://sourceforge.net/projects/llcon/files/)**
 
 3. If you get a warning notice, click on "More info" and "Run anyway" to install Jamulus. 
 
 4. When you're done, have a look at how to setup ASIO4All (scroll down) if you you're using that, and [Hardware Setup](Hardware-Setup).
+
+You can also [compile your own binary](Compiling) if you feel so inclined). 
 
 ## Setting up ASIO4All
 *ASIO4All is not recommended if your audio interface provides its own ASIO driver, since that might have better latency.*

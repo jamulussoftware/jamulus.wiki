@@ -13,7 +13,7 @@
 
 4. If you want to sing (or just talk) with other musicians, either a USB microphone or a mic you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
 
-5. **Highly recommended: an audio interface!** Unless you are a singer with a USB microphone, then to avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
+5. **Some times optional but highly recommended: an audio interface!** Unless you are a singer with a USB microphone, then to avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
@@ -40,19 +40,13 @@ Always connect to servers with the **lowest ping times** as shown in your server
 
 Run Jamulus on any computer using a USB stick (64-bit systems only). Checks your hardware and sets you up like a boss straight out of the box!
 
+Want to see a more step-by-step guide? Have a look at **[this excellent guide](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a)** (_Facebook_)
+
 # All installed?
 
-Have a look [Hardware Setup](Hardware-Setup) 
+Have a look at [Hardware Setup](Hardware-Setup) 
 
 For detailed information on using Jamulus, please see the [Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md). 
-
-**Also [this excellent guide](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a)** (_Facebook_)
-
-## How Jamulus works (in general)
-
-**Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over the world:**
-
-![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
 
 # Having trouble? Can't keep in time?
 
@@ -64,3 +58,8 @@ This is obviously hard for singers and some acoustic musicians, but even if your
 
 Further information about how to avoid listening to yourself (and help with other problems) can be found in the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
 
+## How Jamulus works (in general)
+
+**Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over the world:**
+
+![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)

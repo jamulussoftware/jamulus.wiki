@@ -13,7 +13,7 @@
 
 4. If you want to sing (or just talk) with other musicians, either a USB microphone or a mic you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
 
-5. *Highly recommended: an audio interface!* Unless you are a singer with a USB microphone, then to avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
+5. **Highly recommended: an audio interface!** Unless you are a singer with a USB microphone, then to avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 

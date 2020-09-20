@@ -29,6 +29,12 @@ While using Jamulus, try to make sure that nothing else on your machine or your 
 
 Always connect to servers with the **lowest ping times** as shown in your server list. 15ms or below will give you the best chance of having a good time (although there's other things that affect performance too). Anything higher and you're taking your chances.
 
+## How Jamulus works (in general)
+
+**Jamulus works on the client server principle. Everybody’s audio is sent to a server, mixed and processed there. Afterwards the audio is sent to every client. If a server is made public and registered on a central server, its information will be broadcasted to all clients.**
+
+![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
+
 # Ready? Install Jamulus!
 
 ### [For Windows users](Installation-for-Windows)
@@ -58,9 +64,3 @@ Or put another way, do **not** listen to your direct signal.
 This is obviously hard for singers and some acoustic musicians, but even if your connection is good, when players aren't listening to their **own signal coming back from the server**, your synchronisation **will** suffer. _(For the avoidance of doubt: this has nothing to do with the "mute" controls in Jamulus.)_
 
 Further information about how to avoid listening to yourself (and help with other problems) can be found in the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
-
-## How Jamulus works (in general)
-
-**Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over the world:**
-
-![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)

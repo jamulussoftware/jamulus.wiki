@@ -30,6 +30,13 @@ Please see the [Client Troubleshooting FAQ](Client-Troubleshooting)
 
 # Example Setups
 
+Setting up hardware usually burns down to 4 points, although each setup is different.
+
+1. Plug the interface into a USB port on your computer
+2. Close all programs and start Jamulus
+3. Plug in your instrument/microphone and headphones 
+4. Connect to a Jamulus server and have fun!
+
 ## Simple audio interface connection
 
 This is an example Windows client installation with audio device [Behringer U-CONTROL UCA202](https://www.amazon.com/Behringer-U-Phono-UFO202-Audiophile-Interface/dp/B002GHBYZ0).

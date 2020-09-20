@@ -18,8 +18,6 @@
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
-_¿Hablas español? [Videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)_
-
 
 ## Minimise interruptions!
 

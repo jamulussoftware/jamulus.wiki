@@ -63,7 +63,7 @@ Connect your instrument to the input plugs of the Behringer U-CONTROL UCA202. Pl
 
 #### 4. Connect to a Jamulus server.
 
-Have fun!
+You're done! Have fun!
 
 
 ***

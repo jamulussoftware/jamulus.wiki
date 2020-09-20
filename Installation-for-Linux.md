@@ -154,6 +154,7 @@ if [ "$INSTALLJAMULUS" = "yes" ]; then
     make
     sudo make install
     cd ..
+    echo "(6) Delete the Source Files after Installation"
     rm -R "jamulus-$R"
            
 else

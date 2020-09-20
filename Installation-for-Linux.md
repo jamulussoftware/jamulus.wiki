@@ -58,8 +58,24 @@ A bash script combine all the commands above into one script and instead of copy
 
 ```bash
 #!/bin/sh
-echo "Jamulus Installation Script for Ubuntu 18.04"
-
+DISTRO="Ubuntu"
+LINVERSION="18.04"
+# Get Jamulus Release Name with "curl" and "grep"  
+R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'` 
+echo "Jamulus Installation Script for $DISTRO $LINVERSION"
+echo "Release: $R"
+while true; do
+    read -p "Do you wish to install Jamulus on $DISTRO $LINVERSION?" yn
+    case $yn in
+        [Yy]* ) 
+           echo "Start Installation $DISTRO $LINVERSION"
+           echo "(1) Fetch Release $R from GitHub"
+           wget https://github.com/corrados/jamulus/archive/$R.tar.gz && tar -xvf $R.tar.gz
+         ; break;;
+        [Nn]* ) exit;;
+        * ) echo "Please answer yes or no.";;
+    esac
+done
 ```  
 
 ## Next, set up your sound card to work with Jamulus

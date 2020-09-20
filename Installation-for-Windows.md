@@ -19,10 +19,10 @@ First of all **close all applications** (especially those which could access you
 You may need to experiment a bit to find the right ones since every computer is a bit different. Do this while you're connected to a server to hear your instrument or voice and check if everything is correctly setup.
 
 1. Open Jamulus's settings
-2. Go to _"ASIO Settings"_
-3. Enable _advanced view_ in ASIO4All (click the tool icon on the bottom right)
-4. Open your soundcard inputs by clicking the _plus icon_ next to the soundcard name. 
-5. Now enable/disable the correct inputs/outputs
+1. Go to _"ASIO Settings"_
+1. Enable _advanced view_ in ASIO4All (click the tool icon on the bottom right)
+1. Open your soundcard inputs by clicking the _plus icon_ next to the soundcard name. 
+1. Now enable/disable the correct inputs/outputs
 
 Many internal sound cards are named Realtek High Definition Audio, Conexant or similar. 
 Headphones and speakers are often labeled as output and microphones as inputs.
@@ -33,4 +33,4 @@ Enabled and accessible inputs/outputs show a lit up on/off button and a play but
 ## All installed?
 Jamulus has been installed now. If you haven't set up your audio gear yet, have a look at [Hardware Setup](Hardware-Setup).
 
-For detailed information on using Jamulus, please see the [help manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md)
+For detailed information on using Jamulus, please see the [help manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md).

@@ -130,11 +130,11 @@ if [ "$INSTALLJAMULUS" = "yes" ]; then
                           echo "Perform Installation Specifics for $DISTRO Version $DISTRO" 
                       fi  
 	
-  	elif [ "$DISTRO" == "Debian" ]
+  	elif [ "$DISTRO" = "Debian" ]
 	then    
 			  sudo apt-get install build-essential qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev 
 			  sudo apt-get install qjackctl
-	elif [ "$DISTRO" == "Fedora" ]
+	elif [ "$DISTRO" = "Fedora" ]
 	then    
 			  sudo dnf install qt5-qtdeclarative-devel jack-audio-connection-kit-dbus jack-audio-connection-kit-devel 
 			  sudo dnf install qjackctl

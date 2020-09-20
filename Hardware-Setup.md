@@ -33,7 +33,7 @@ Please see the [Client Troubleshooting FAQ](Client-Troubleshooting)
 Setting up hardware usually burns down to 4 points, although each setup is different.
 
 1. Plug the interface into a USB port on your computer
-2. Close all programs and start Jamulus
+2. Close all programs and start Jamulus (don't forget to choose the right inputs in Jamulus's settings)
 3. Plug in your instrument/microphone and headphones 
 4. Connect to a Jamulus server and have fun!
 

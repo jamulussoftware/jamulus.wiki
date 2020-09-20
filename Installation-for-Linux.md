@@ -53,6 +53,15 @@ make
 sudo make install
 ~~~
 
+## Bash Script for Download and Compile
+A bash script combine all the commands above into one script and instead of copy and paste the commands above into the Linux shell and execute them step by step, you would just run one script e.g. `install4ubuntu.sh` for the combining scripts for Ubuntu. If the command are different on Ubuntu releases the script name might append a postfix for the release e.g. `install4ubuntu18_4.sh`
+
+```bash
+#!/bin/sh
+echo "Jamulus Installation Script for Ubuntu 18.04"
+
+```  
+
 ## Next, set up your sound card to work with Jamulus
 
 Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use QjackCtl. The exact settings for Jack will depend on what your audio interface/sound card is capable of. 

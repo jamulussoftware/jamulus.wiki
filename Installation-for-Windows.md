@@ -31,5 +31,4 @@ If nothing works, try to restart Jamulus and/or your PC.
 Enabled and accessible inputs/outputs show a lit up on/off button and a play button. If you see a red cross or a yellow symbol, you might need to close other applications. More info about how to configure ASIO4All can be found in the ASIO4All manual. This can most likely be found on your desktop or in the folder where the ASIO4All binary is installed (usually `C:\Program Files (x86)\ASIO4ALL v2\`).
 
 ## All installed?
-
-Have a look at [Hardware Setup](Hardware-Setup)
+Jamulus has been installed now. If you haven't set up your audio gear yet, have a look at [Hardware Setup](Hardware-Setup)

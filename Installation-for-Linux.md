@@ -72,6 +72,8 @@ then
     echo "Perform Installation Specifics for $DISTRO Version $DISTRO" 
 fi  
 ```
+The variable `LINVERSION` is currently not used in the following script but it is just a demo how to use the version specific installation commands.
+
 ### Adaptation of the Installation Script
 If you want to create an installation script for debian just copy the script `install4ubuntu18_4.sh` to `install4debian10_6.sh` and modify the distro variables to
 ```bash
@@ -161,6 +163,25 @@ else
 fi
 
 ```  
+### Future Improvements of the Script for Jamulus
+The script can ask in the very beginning for which linux distribution the installation script should be called.
+This can be tested with the command `lsb_release`
+
+With the `lsb_release` command the command returns the distribution specific information about a Linux distro.
+With a `grep` command with regular expression the variable `DISTRO` and `LINVERSION`.
+E.g. the Ubuntu based systems return with the command the following information.
+```bash
+$ lsb_release -a
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 11.04
+Release:        11.04
+Codename:       natty
+```
+
+The challenge is, that `lsb_release` command must be available on Linux system. On CentOS/Fedora based systems `lsb_release` command is only available, if the `lsb` core packages are installed. So the automated Linux version detected might no work. 
+
+So reading the `DISTRO` and `LINVERION` with the `read` command might be the better distribution dependent improvement than an automated setting with `lsb_release`.
 
 ## Next, set up your sound card to work with Jamulus
 

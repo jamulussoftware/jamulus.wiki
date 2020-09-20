@@ -27,8 +27,9 @@ For more information see [this Apple Support Page](https://support.apple.com/en-
 
 ***
 
-## All installed?
-
-Have a look at [Hardware Setup](Hardware-Setup)
 
 **See also [this excellent guide](http://web.archive.org/web/20200406181452/https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/) by [Simon Tomlinson](https://www.facebook.com/simon.james.tomlinson?eid=ARBQoY3KcZAtS3pGdLJuqvQTeRSOo4gHdQZT7nNzOt1oPMGgZ4_3GERe-rOyH5PxsSHVYYXjWwcqd71a) (or [directly on Facebook](https://www.facebook.com/notes/jamulus-online-musicianssingers-jamming/idiots-guide-to-jamulus-app/510044532903831/)).**
+
+## All installed?
+
+Jamulus has been installed now. If you haven't set up your audio gear yet, have a look at [Hardware Setup](Hardware-Setup)

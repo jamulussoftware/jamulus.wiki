@@ -56,6 +56,31 @@ sudo make install
 ## Bash Script for Download and Compile
 A bash script combine all the commands above into one script and instead of copy and paste the commands above into the Linux shell and execute them step by step, you would just run one script e.g. `install4ubuntu.sh` for the combining scripts for Ubuntu. If the command are different on Ubuntu releases the script name might append a postfix for the release e.g. `install4ubuntu18_4.sh`
 
+### Installation dependent on Linux Distribution
+The following script call different installation commands dependent on the Linux distribution.
+The variable `DISTRO` defines which commands are executed. Set the variable dependent on your Linux distribution you are using.
+* `DISTRO="Ubuntu` for a Ubuntu or Linux Mint
+* `DISTRO="Debian` for a Debian or Raspian Linux
+* `DISTRO="Fedora` for a Fedora Linux
+Furthermore if the installation is dependent of the release the variable `LINVERSION` is introduced but is currently not used. In the Ubuntu if statement there is an example how version dependent installation calls can be performed.
+```bash
+if [ "$LINVERSION"  = "18.4" ]
+then
+    echo "Perform Installation Specifics for $DISTRO Version $DISTRO" 
+fi  
+```
+### Adaptation of the Installation Script
+If you want to create an installation script for debian just copy the script `install4ubuntu18_4.sh` to `install4debian10_6.sh` and modify the distro variables to
+```bash
+#!/bin/sh
+# set DISTRO either to "Ubuntu", "Debian" or "Fedora"
+DISTRO="Debian"
+LINVERSION="10.6"
+```
+After that test the installation on debian and modify the commands so that the installation script works on Debian. Please share working installation scripts in this Wiki. The maintainer of this repository might add a folder in this repository `/install_scripts` for working installation scripts. Create a pull request for new installation scripts or create an issue with a request to ask a documented and tested installation script to this repository.
+
+### The Installation Script
+Copy the following installation script into a file and save it to the filename `install4ubuntu18_4.sh`. After saving the file e.g. in your `Download` directory change to the directory and call the following script with `sh install4ubuntu18_4.sh`.
 ```bash
 #!/bin/sh
 # set DISTRO either to "Ubuntu", "Debian" or "Fedora"
@@ -100,7 +125,7 @@ if [ "$INSTALLJAMULUS" = "yes" ]; then
 		      sudo apt-get install cmake qmake gcc g++ 
 		      sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev 
 		      sudo apt-get install qjackctl
-                      if [ "c"  = "18.4" ]
+                      if [ "$LINVERSION"  = "18.4" ]
                       then
                           echo "Perform Installation Specifics for $DISTRO Version $DISTRO" 
                       fi  

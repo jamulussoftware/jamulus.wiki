@@ -161,21 +161,28 @@ fi
 
 ## Next, set up your sound card to work with Jamulus
 
+### Configure Jack with QJackCtl
 Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use `QjackCtl`. 
-* Open the command shell e.g. with Crtl-T and 
-* execute the command `qjackctl`
+* Open the command shell e.g. with Crtl-Alt-T and 
+* execute the command `qjackctl` you will see the Jack Audio Connection Kit
+* Start Jack 
+You can `Stop` Jack after Quitting Jamulus)
 
 
 The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
 
-Configure Jack to do the following:
+Configure Jack in `qjackctl` in Settings and do the following:
 
 1. Set the audio **Interface** to the one you want (there may be several in the list)
 2. Set the **Sample Rate to 48000**
 3. Set the **Frames/Period to 128** and Periods/Buffer at 2 at first
 4. Restart Jack to take any new settings
 
-**To run Jamulus, type `Jamulus`** (with a capital J) **on the command line** (you should see the Jamulus client window appear)
+### Start Jamulus
+* Open the command shell e.g. with Crtl-Alt-T and 
+* execute the command `Jamulus` you will start the Jamulus Client
+
+**Remark:** To run Jamulus, type `Jamulus` (with a capital J) on the command line. You should see the Jamulus client in a window.
 
 Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory you compiled from. 
 

@@ -35,6 +35,8 @@ Always connect to servers with the **lowest ping times** as shown in your server
 
 ![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
 
+More detailed information can be found in [this paper by Volker Fischer](https://llcon.sourceforge.io/PerformingBandRehearsalsontheInternetWithJamulus.pdf).
+
 # Ready? Install Jamulus!
 
 ### [For Windows users](Installation-for-Windows)

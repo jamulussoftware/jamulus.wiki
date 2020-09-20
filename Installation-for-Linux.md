@@ -150,12 +150,13 @@ if [ "$INSTALLJAMULUS" = "yes" ]; then
 	cd "jamulus-$R"
 	# ls
 	qmake Jamulus.pro
-    make clean
-    make
-    sudo make install
-    cd ..
-    echo "(6) Delete the Source Files after Installation"
-    rm -R "jamulus-$R"
+	make clean
+        make
+        sudo make install
+        echo "Compilation DONE"
+        cd ..
+        echo "(6) Delete the Source Files after Installation"
+        rm -R "jamulus-$R"
            
 else
 

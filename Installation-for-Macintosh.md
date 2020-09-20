@@ -32,4 +32,6 @@ For more information see [this Apple Support Page](https://support.apple.com/en-
 
 ## All installed?
 
-Jamulus has been installed now. If you haven't set up your audio gear yet, have a look at [Hardware Setup](Hardware-Setup)
+Jamulus has been installed now. If you haven't set up your audio gear yet, have a look at [Hardware Setup](Hardware-Setup).
+
+For detailed information on using Jamulus, please see the [help manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md)

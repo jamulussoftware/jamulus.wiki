@@ -169,12 +169,13 @@ fi
 
 ### Configure Jack with QJackCtl
 Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use `QjackCtl`. 
-* Open the command shell e.g. with Crtl-Alt-T and 
-* execute the command `qjackctl` you will see the Jack Audio Connection Kit
-* Start Jack 
+* Open the **command shell** e.g. with Crtl-Alt-T and 
+* execute the command `qjackctl` you will see the **Jack Audio Connection Kit**
+* Check or adapt the **settings**  in `QjackCtl` (see settings below) 
+* Start Jack by pressing the **Start-Button** 
 You can `Stop` Jack after Quitting Jamulus)
 
-
+** Settings for Jack Audio Connection Kit**
 The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
 
 Configure Jack in `qjackctl` in Settings and do the following:

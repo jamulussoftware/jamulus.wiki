@@ -161,7 +161,12 @@ fi
 
 ## Next, set up your sound card to work with Jamulus
 
-Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use QjackCtl. The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
+Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use `QjackCtl`. 
+* Open the command shell e.g. with Crtl-T and 
+* execute the command `qjackctl`
+
+
+The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
 
 Configure Jack to do the following:
 

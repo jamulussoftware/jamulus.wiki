@@ -82,7 +82,7 @@ If you want to create an installation script for debian just copy the script `in
 DISTRO="Debian"
 LINVERSION="10.6"
 ```
-After that test the installation on debian and modify the commands so that the installation script works on Debian. Please share working installation scripts in this Wiki. The maintainer of this repository might add a folder in this repository `/install_scripts` for working installation scripts. Create a pull request for new installation scripts or create an issue with a request to ask a documented and tested installation script to this repository.
+After that test the installation on debian and modify the commands so that the installation script works on Debian. Please share working installation scripts in this Wiki. The maintainer of this repository might add a folder in this repository `/install_scripts` for working installation scripts. Create a pull request for new installation scripts or create an issue with a request to add a documented and tested installation script to this repository.
 
 ### The Installation Script
 Copy the following installation script into a file and save it to the filename `install4ubuntu18_4.sh`. After saving the file e.g. in your `Download` directory change to the directory and call the following script with `sh install4ubuntu18_4.sh`.
@@ -189,7 +189,7 @@ Configure Jack in `qjackctl` in Settings and do the following:
 
 ### Start Jamulus
 * Open the command shell e.g. with Crtl-Alt-T and 
-* execute the command `Jamulus` you will start the Jamulus Client
+* execute the command `Jamulus` and you will start the Jamulus Client
 
 **Remark:** To run Jamulus, type `Jamulus` (with a capital J) on the command line. You should see the Jamulus client in a window.
 

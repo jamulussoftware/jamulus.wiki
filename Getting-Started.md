@@ -4,7 +4,7 @@
 
 
 ## You will need
-
+How to get started with Jamulus? That’s not difficult. Make sure you have: 
 1. A PC with either Windows 10, MacBook/iMac OS X El Capitan (v10.11) or higher, or Linux. For the Jamulus software to run stable it is recommended to use a PC with at least 1.5GHz CPU frequency.
 
 1. Headphones to prevent echo or feedback (particularly if singing or playing acoustic instruments)
@@ -50,7 +50,7 @@ Run Jamulus on any computer using a USB stick (64-bit systems only). Checks your
 
 # All installed?
 
-Have a look [Hardware Setup](Hardware-Setup) 
+If you set up Jamulus, have a look [Hardware Setup](Hardware-Setup) 
 
 For detailed information on using Jamulus, please see the [Help Manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md). 
 

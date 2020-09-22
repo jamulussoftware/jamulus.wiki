@@ -4,7 +4,7 @@
 
 You want to run Jamulus on macOS? To install the client and server follow these instructions.
 
-1. [Download the latest version](https://sourceforge.net/projects/llcon/files/)
+1. [Download the latest version of Jamulus](https://sourceforge.net/projects/llcon/files/)
 
 1. Double-click on the .zip file, which will create new folder of same name. The folder contains the license file and a `.dmg` file containing the application.
 

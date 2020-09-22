@@ -2,6 +2,8 @@
 
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Windows installation
 
+You want to run Jamulus on Windows? To install the client and server follow these instructions.
+
 1. Download and install an ASIO Driver. It is recommended to use a sound card with a native ASIO driver. If you don't have one, install [this free ASIO driver (ASIO4All)](http://www.asio4all.org) **before** installing Jamulus.
 
 2. **Afterwards** [download and run the Jamulus Windows installer](https://sourceforge.net/projects/llcon/files/)

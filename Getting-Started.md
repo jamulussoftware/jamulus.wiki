@@ -2,6 +2,7 @@
 
 [Home](Home) \> Using Jamulus
 
+This wiki is multilingual. To change the language please click the language selector at the top of this page.
 
 ## You will need
 How to get started with Jamulus? How to setup Jamulus? That’s not difficult. Make sure you have: 
@@ -14,8 +15,6 @@ How to get started with Jamulus? How to setup Jamulus? That’s not difficult. M
 1. Optional: A **Microphone**. If you want to sing (or just talk) with other musicians, either a _USB microphone_ or a _mic_ you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). Integrated laptop mics usually work but don't provide good quality. You can always communicate over the text chat window if you don't have a mic.
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
-
-_¿Hablas español? [Videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)_
 
 
 ## How Jamulus works (in general)

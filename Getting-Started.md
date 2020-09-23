@@ -5,13 +5,13 @@
 
 ## You will need
 How to get started with Jamulus? How to setup Jamulus? That’s not difficult. Make sure you have: 
-1. A PC with either _Windows 10_, MacBook/iMac OS X _El Capitan (v10.11) or higher_, or _Linux_. For the Jamulus software to run stable it is recommended to use a PC with at least _1.5GHz CPU frequency_.
+1. A computer (Jamulus supports _Windows 10_, OS X _El Capitan (v10.11) or higher_ and _Linux_. For the Jamulus to run stable it is recommended to use a computer with at least _1.5GHz CPU frequency_.)
 
-1. _Headphones_ to prevent echo or feedback (particularly if singing or playing acoustic instruments)
+1. _Headphones_ (to prevent echo or feedback. Particularly if singing or playing acoustic instruments)
 
-1. A **wired** Internet connection (Ethernet, don't use Wi-Fi since it introduces latency and quality issues) with a speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
+1. A **wired** Internet connection (Ethernet, don't use Wi-Fi since it introduces latency and quality issues) with a speed of at least 200Kbps (0.2Mbps) up and down. 800Kbps or higher recommended ([more details here](Quality,-delay-and-network-bandwidth)). Most broadband connections fulfill this requirement. If you have 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus.
 
-1. If you want to sing (or just talk) with other musicians, either a _USB microphone_ or a _mic_ you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
+1. Optional: If you want to sing (or just talk) with other musicians, either a _USB microphone_ or a _mic_ you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 

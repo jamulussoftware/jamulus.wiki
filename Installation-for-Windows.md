@@ -20,6 +20,8 @@ You can also [compile your own binary](Compiling) if you feel so inclined.
 First of all **close all applications** (especially those which could access your soundcard like your browser) to minimize conflicts. Now make sure that only the **correct inputs/outputs** in its control panel **are switched on**. 
 You may need to experiment a bit to find the right ones since every computer is a bit different. Do this while you're connected to a server to hear your instrument or voice and check if everything is correctly setup.
 
+### How to setup ASIO4All inputs
+
 1. Open Jamulus's settings
 1. Go to _"ASIO Settings"_
 1. Enable _advanced view_ in ASIO4All (click the tool icon on the bottom right)

@@ -88,6 +88,8 @@ If you get problems with sound breaking up (in particular XRUN errors reported b
 Have a look at [Hardware Setup](Hardware-Setup).
 For detailed information on using Jamulus, please see the [help manual](https://github.com/corrados/jamulus/blob/master/src/res/homepage/manual.md).
 
+***
+
 ## To update your installation to a new release
 
 Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus) and repeat just the [compilation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.

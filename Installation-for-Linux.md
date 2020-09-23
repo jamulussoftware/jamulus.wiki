@@ -65,6 +65,7 @@ Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to conf
 You can `Stop` Jack after Quitting Jamulus)
 
 **Settings for Jack Audio Connection Kit**
+
 The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
 
 Configure Jack in `qjackctl` in Settings and do the following:

@@ -23,12 +23,13 @@ _Les francophones peuvent consulter une petite doc [en français ici](https://gi
 ![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
 _Jamulus works on the client server principle. Everybody’s audio is sent to a server, mixed and processed there. Afterwards the audio is sent to every client. If a server is made public and registered on a central server, its information will be broadcasted to all clients._
 
-## Highly recommended: an audio interface!
+## Minimise interruptions!
+
+Minimizing latency and interruptions is crucial for high quality, low latency sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on. 
+
+### Highly recommended: an audio interface!
 
 Unless you are a singer with a USB microphone, then to avoid latency you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
-
-## Minimise interruptions!
-Minimizing latency and interruptions is crucial for high quality, low latency sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on.  
 
 ### Ping time!
 

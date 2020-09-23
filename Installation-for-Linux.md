@@ -58,25 +58,25 @@ sudo make install
 
 ### Configure Jack with QJackCtl
 Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use `QjackCtl`. 
-* Open the **command shell** e.g. with Crtl-Alt-T and 
-* execute the command `qjackctl` you will see the **Jack Audio Connection Kit**
-* Check or adapt the **settings**  in `QjackCtl` (see settings below) 
-* Start Jack by pressing the **Start-Button** 
+1. Open the **command shell** e.g. with Crtl-Alt-T and 
+1. execute the command `qjackctl` you will see the **Jack Audio Connection Kit**
+1. Check or adapt the **settings**  in `QjackCtl` (see settings below) 
+1. Start Jack by pressing the **Start-Button** 
 You can `Stop` Jack after Quitting Jamulus)
 
-** Settings for Jack Audio Connection Kit**
+**Settings for Jack Audio Connection Kit**
 The exact settings for Jack will depend on what your audio interface/sound card is capable of. 
 
 Configure Jack in `qjackctl` in Settings and do the following:
 
 1. Set the audio **Interface** to the one you want (there may be several in the list)
-2. Set the **Sample Rate to 48000**
-3. Set the **Frames/Period to 128** and Periods/Buffer at 2 at first
-4. Restart Jack to take any new settings
+1. Set the **Sample Rate to 48000**
+1. Set the **Frames/Period to 128** and Periods/Buffer at 2 at first
+1. Restart Jack to take any new settings
 
 ### Start Jamulus
-* Open the command shell e.g. with Crtl-Alt-T and 
-* execute the command `Jamulus` and you will start the Jamulus Client
+1. Open the command shell e.g. with Crtl-Alt-T and 
+1. execute the command `Jamulus` and you will start the Jamulus Client
 
 **Remark:** To run Jamulus, type `Jamulus` (with a capital J) on the command line. You should see the Jamulus client in a window.
 

@@ -10,7 +10,7 @@ How to get started with Jamulus? How to setup Jamulus? That’s not difficult. M
 
 1. **Headphones** (to prevent echo or feedback. Particularly if singing or playing acoustic instruments. To reduce latency, don't use Bluetooth headphones.)
 
-1. A **wired Internet connection** (Ethernet, don't use Wi-Fi since it introduces latency and quality issues) with a speed of at least 200Kbps (0.2Mbps) up and down. 800Kbps or higher recommended ([more details here](Quality,-delay-and-network-bandwidth)). Most broadband connections fulfill this requirement. If you have 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus.
+1. A **wired internet connection** (Ethernet, don't use Wi-Fi since it introduces latency and quality issues) with a speed of at least 200Kbps (0.2Mbps) up and down. 800Kbps or higher recommended ([more details here](Quality,-delay-and-network-bandwidth)). Most broadband connections fulfill this requirement. If you have 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus.
 
 1. Optional: A **Microphone**. If you want to sing (or just talk) with other musicians, either a _USB microphone_ or a _mic_ you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). Integrated laptop mics usually work but don't provide good quality. You can always communicate over the text chat window if you don't have a mic.
 

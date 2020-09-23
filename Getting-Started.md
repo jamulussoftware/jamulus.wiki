@@ -5,13 +5,13 @@
 
 ## You will need
 How to get started with Jamulus? How to setup Jamulus? That’s not difficult. Make sure you have: 
-1. A PC with either Windows 10, MacBook/iMac OS X El Capitan (v10.11) or higher, or Linux. For the Jamulus software to run stable it is recommended to use a PC with at least 1.5GHz CPU frequency.
+1. A PC with either _Windows 10_, MacBook/iMac OS X _El Capitan (v10.11) or higher_, or _Linux_. For the Jamulus software to run stable it is recommended to use a PC with at least _1.5GHz CPU frequency_.
 
-1. Headphones to prevent echo or feedback (particularly if singing or playing acoustic instruments)
+1. _Headphones_ to prevent echo or feedback (particularly if singing or playing acoustic instruments)
 
-1. A **wired** Internet connection (Ethernet, don't use Wi-Fi) with a speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
+1. A **wired** Internet connection (Ethernet, don't use Wi-Fi since it introduces latency and quality issues) with a speed of at least 200Kbps (0.2Mbps) up and down, with 800Kbps recommended ([more details here](Quality,-delay-and-network-bandwidth)). If you have a broadband connection of 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus. 
 
-1. If you want to sing (or just talk) with other musicians, either a USB microphone or a mic you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
+1. If you want to sing (or just talk) with other musicians, either a _USB microphone_ or a _mic_ you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). But you can communicate over the text chat window if you don't have a mic.
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
@@ -23,14 +23,14 @@ _¿Hablas español? [Videotutorial en castellano!](https://youtu.be/n3lsE1CCz1U)
 **Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over the world:**
 
 ![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
+_Jamulus works on the client server principle. Everybody’s audio is sent to a server, mixed and processed there. Afterwards the audio is sent to every client. If a server is made public and registered on a central server, its information will be broadcasted to all clients._
 
 ## Highly recommended: an audio interface!
 
 Unless you are a singer with a USB microphone, then to avoid "latency" (delay between you playing your instrument and you hearing it) you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
 
 ## Minimise interruptions!
-
-While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on.  
+Minimizing latency and interruptions is crucial for high quality, low latency sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on.  
 
 ### Ping time!
 

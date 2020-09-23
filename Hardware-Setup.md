@@ -24,10 +24,6 @@ Success with Jamulus is partially dependent on the quality of your audio device 
 
 _(Thanks to [pcar75](https://github.com/pcar75) for this information)_
 
-## Having problems?
-
-Please see the [Client Troubleshooting FAQ](Client-Troubleshooting)
-
 # Example Setups
 
 Setting up hardware usually burns down to 4 points, although each setup is different.
@@ -65,6 +61,9 @@ Connect your instrument to the input plugs of the Behringer U-CONTROL UCA202. Pl
 
 You're done! Have fun!
 
+## Having problems?
+
+Please see the [Client Troubleshooting FAQ](Client-Troubleshooting)
 
 ***
 

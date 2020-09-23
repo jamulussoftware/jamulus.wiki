@@ -35,7 +35,7 @@ Unless you are a singer with a USB microphone, then to avoid latency you are str
 
 Always connect to servers with the **lowest ping times** as shown in your server list. 15ms or below will give you the best chance of having a good time (although there's other things that affect performance too). Anything higher and you're taking your chances.
 
-# Ready? Install Jamulus!
+## Ready? Install Jamulus!
 
 ### [For Windows users](Installation-for-Windows)
 

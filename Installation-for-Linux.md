@@ -4,9 +4,6 @@
 
 **Right now, we don't provide official packages for Jamulus, but compiling the sources is quite easy. You can also have a look at issue [#223](https://github.com/corrados/jamulus/issues/223) to see if your distribution provides a package.**
 
-## Installation Script 
-The following download and installation commands are aggregated in an installation script (see section **"Bash Script for Download and Compile"**). Perform the following steps step by step if you want to adapt the installation script for a new Linux distribution. If everything runs fine add or adapt the successful list of commands to the installation script below and create a pull request to update the installation script for this repository.
-
 ## Get Jamulus
 
 Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and download and unzip the sources for the [latest release](https://github.com/corrados/jamulus/releases/latest). 

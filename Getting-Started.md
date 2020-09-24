@@ -3,13 +3,12 @@
 [Home](Home) \> Using Jamulus
 
 ## You will need
-1. **A computer** (Jamulus supports _Windows 10_, OS X _El Capitan (v10.11) or higher_ and _Linux_. For the Jamulus to run stable it is recommended to use a computer with at least _1.5GHz CPU frequency_.)
+1. **A computer** running either _Windows 10_, OS X _El Capitan (v10.11) or higher_ and _Linux_. 
 
-1. **Headphones** (to prevent echo or feedback. Particularly if singing or playing acoustic instruments. To reduce "latency" (delay between you playing your instrument and you hearing it), don't use Bluetooth headphones.)
+1. **Wired headphones** to prevent echo or feedback and (if singing or playing acoustic instruments) to make sure you keep in time with others.
 
-1. A **wired internet connection** (Ethernet, don't use Wi-Fi since it introduces latency and quality issues) with a speed of at least 200Kbps (0.2Mbps) up and down. 800Kbps or higher recommended ([more details here](Quality,-delay-and-network-bandwidth)). Most broadband connections fulfill this requirement. If you have 10Mbits down and 1Mbps up, you're unlikely to run into any bandwidth-related issues using Jamulus.
+1. A **wired internet connection** (don't use Wi-Fi, it will cause sound problems). Most broadband connections will be fine ([full details here](Quality,-delay-and-network-bandwidth)). If you have 10Mbits down and 1Mbps up, you're unlikely to run into bandwidth-related issues.
 
-1. Optional: A way to input your music into your PC like a **microphone**. If you want to sing (or just talk) with other musicians, either a _USB microphone_ or a _mic_ you can connection to a socket on the PC (note that mics should have a sample/word rate of 48 kHz). Integrated laptop mics usually work but don't provide good quality. You can always communicate over the text chat window if you don't have a mic. If you play e.g. a guitar you have to use an audio interface.
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 

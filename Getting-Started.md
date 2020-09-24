@@ -9,17 +9,14 @@
 
 1. A **wired internet connection** (don't use Wi-Fi, it will cause sound problems). Most broadband connections will be fine ([full details here](Quality,-delay-and-network-bandwidth)). If you have 10Mbits down and 1Mbps up, you're unlikely to run into bandwidth-related issues.
 
-
-_Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
-
-
-## Minimise interruptions!
-
-Minimizing latency and interruptions is crucial for high quality, low latency sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on. 
-
 ### Highly recommended: an audio interface!
 
 Unless you are a singer with a USB microphone, then to avoid latency you are strongly advised to use an audio interface: a box that you can plug your instrument(s) into rather than using your computer's built-in sound card. The interface will connect to your PC usually via USB. See [Hardware Setup](Hardware-Setup).
+
+
+### Minimise interruptions!
+
+Minimizing latency and interruptions is crucial for high quality, low latency sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on. 
 
 ### Ping time!
 

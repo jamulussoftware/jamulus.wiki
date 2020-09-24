@@ -3,7 +3,7 @@
 [Home](Home) \> Using Jamulus
 
 ## You will need
-1. **A computer** running either _Windows 10_, OS X _El Capitan (v10.11) or higher_ and _Linux_. 
+1. **A computer** running either **Windows 10**, **MacOS X** El Capitan (v10.11) or higher, or **Linux**. 
 
 1. **Wired headphones** to prevent echo or feedback and (if singing or playing acoustic instruments) to make sure you keep in time with others.
 
@@ -12,12 +12,6 @@
 
 _Les francophones peuvent consulter une petite doc [en français ici](https://github.com/fredsiva/corojam/blob/master/README.md)._
 
-## How Jamulus works (in general)
-
-**Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over the world:**
-
-![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
-_Jamulus works on the client server principle. Everybody’s audio is sent to a server, mixed and processed there. Afterwards the audio is sent to every client. If a server is made public and registered on a central server, its information will be broadcasted to all clients._
 
 ## Minimise interruptions!
 
@@ -61,3 +55,9 @@ This is obviously hard for singers and some acoustic musicians, but even if your
 
 Further information about how to avoid listening to yourself (and help with other problems) can be found in the [Troubleshooting FAQ section](Client-Troubleshooting) (_currently under construction_)
 
+## How Jamulus works (in general)
+
+**Here's how millions of people are using Jamulus to play, sing and teach music with other people in real time, all over the world:**
+
+![Overview](https://user-images.githubusercontent.com/4561747/79309764-bd387280-7ef2-11ea-9d81-1e81302525e6.png)
+_Jamulus works on the client server principle. Everybody’s audio is sent to a server, mixed and processed there. Afterwards the audio is sent to every client. If a server is made public and registered on a central server, its information will be broadcasted to all clients._

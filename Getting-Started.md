@@ -7,7 +7,7 @@
 
 1. **Wired headphones** to prevent echo or feedback and (if singing or playing acoustic instruments) to make sure you keep in time with others.
 
-1. A **wired internet connection** (don't use Wi-Fi, it will cause sound problems). Most broadband connections will be fine ([full details here](Quality,-delay-and-network-bandwidth)). If you have 10Mbits down and 1Mbps up, you're unlikely to run into bandwidth-related issues.
+1. **A wired internet connection** (don't use Wi-Fi, it will cause sound problems). Most broadband connections will be fine ([full details here](Quality,-delay-and-network-bandwidth)). If you have 10Mbits down and 1Mbps up, you're unlikely to run into bandwidth-related issues.
 
 ### Highly recommended: an audio interface!
 
@@ -16,7 +16,7 @@ Unless you are a singer with a USB microphone, then to avoid latency you are str
 
 ### Minimise interruptions!
 
-Minimizing latency and interruptions is crucial for high quality, low latency sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on. 
+Minimizing "latency" (signal delay) is crucial for playing successfully together sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on. 
 
 ### Ping time!
 

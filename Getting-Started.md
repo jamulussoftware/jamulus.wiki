@@ -2,8 +2,6 @@
 
 [Home](Home) \> Using Jamulus
 
-This wiki is multilingual. To change the language please click the language selector at the top of this page.
-
 ## You will need
 How to get started with Jamulus? How to setup Jamulus? That’s not difficult. Make sure you have: 
 1. **A computer** (Jamulus supports _Windows 10_, OS X _El Capitan (v10.11) or higher_ and _Linux_. For the Jamulus to run stable it is recommended to use a computer with at least _1.5GHz CPU frequency_.)

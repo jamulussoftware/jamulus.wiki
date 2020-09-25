@@ -16,11 +16,10 @@ R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep 
 
 ## Install dependencies
 
+1. Update your package list (e.g. on Debian based distributions with `sudo apt-get update`).
+1. Install the dependent packages:
+
 On **Ubuntu-based** distributions 18.04+, and on Debian 9 or 10:
-
-First, update your package list: `sudo apt-get update`
-
-Now install the dependent packages:
 
 `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
 
@@ -34,7 +33,7 @@ On **Fedora**:
 
 #### Qjackctl: Optional, but recommended
 
-[QjackCtl](https://qjackctl.sourceforge.io) is a utility to help you set up the Jack audio server (installed as part of the dependencies above). Install it via 
+[QjackCtl](https://qjackctl.sourceforge.io) is a utility to help you set up the Jack audio server (installed as part of the dependencies above). Install it via e.g.
 
 `sudo apt-get install qjackctl`
 

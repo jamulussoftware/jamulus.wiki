@@ -16,7 +16,7 @@ Unless you are a singer with a USB microphone, then to avoid latency you are str
 
 ### Minimise interruptions!
 
-Minimizing "latency" (signal delay) is crucial for playing successfully together sound. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on. 
+Minimizing "latency" (signal delay) is crucial for playing successfully together. While using Jamulus, try to make sure that nothing else on your machine or your network is competing against it. Don't watch YouTube/Netflix, or have anything else running on the machine that you are using Jamulus on. 
 
 ### Ping time!
 

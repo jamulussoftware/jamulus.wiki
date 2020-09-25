@@ -56,7 +56,7 @@ sudo make install
 ~~~
 
 
-## Set up your sound card to work with Jamulus
+## Set up your sound card
 
 ### Configure Jack with QJackCtl
 Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use `QjackCtl`. 

@@ -6,7 +6,8 @@
 
 ## Get Jamulus sources
 
-Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and download and unzip the sources for the [latest release](https://github.com/corrados/jamulus/releases/latest). 
+1. Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros)
+1. Download and unzip the sources for the [latest release](https://github.com/corrados/jamulus/releases/latest). 
 
 If you wish, you can also clone the GitHub repo or use this one-liner instead:
 ~~~
@@ -15,17 +16,19 @@ R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep 
 
 ## Install dependencies
 
-On **Ubuntu-based** distributions 18.04+, and on Debian 9 or 10, use this:
+On **Ubuntu-based** distributions 18.04+, and on Debian 9 or 10:
 
 First, update your package list: `sudo apt-get update`
 
-Now you can install the dependent packages: `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
+Now install the dependent packages:
 
-On **Debian** 11 (bullseye) or later, and Raspberry Pi Raspbian Buster release or later, use:
+`sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
+
+On **Debian** 11 (bullseye) or later, and Raspberry Pi Raspbian Buster release or later:
 
 `sudo apt-get install build-essential qtdeclarative5-dev  qt5-default qttools5-dev-tools libjack-jackd2-dev` 
 
-On **Fedora** use:
+On **Fedora**:
 
 `sudo dnf install qt5-qtdeclarative-devel jack-audio-connection-kit-dbus jack-audio-connection-kit-devel`
 

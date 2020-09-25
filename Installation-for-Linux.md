@@ -4,22 +4,22 @@
 
 **Right now, we don't provide official packages for Jamulus, but you can use an [all-in-one script](Linux-Client-Install-Script) if you want. Meanwhile, compiling the sources is quite easy. You can also have a look at issue [#223](https://github.com/corrados/jamulus/issues/223) to see if your distribution provides a package.**
 
-## Get Jamulus
+## Get Jamulus sources
 
 Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros), and download and unzip the sources for the [latest release](https://github.com/corrados/jamulus/releases/latest). 
 
-If you wish to use git (`sudo apt install git`), use this to get the latest release instead:
+If you wish to use git (installation with `sudo apt install git`), use this to get the latest release instead:
 ~~~
 R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'` && wget https://github.com/corrados/jamulus/archive/$R.tar.gz && tar -xvf $R.tar.gz
 ~~~
 
-## Install the dependent packages
+## Install dependencies
 
 On **Ubuntu-based** distributions 18.04+, and on Debian 9 or 10, use this:
 
-First, `sudo apt-get update` (or you may get "not found" messages)
+First, update your package list: `sudo apt-get update`
 
-`sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
+Now you can install the dependent packages: `sudo apt-get install build-essential qt5-qmake qtdeclarative5-dev qt5-default qttools5-dev-tools libjack-jackd2-dev`
 
 On **Debian** 11 (bullseye) or later, and Raspberry Pi Raspbian Buster release or later, use:
 
@@ -29,9 +29,9 @@ On **Fedora** use:
 
 `sudo dnf install qt5-qtdeclarative-devel jack-audio-connection-kit-dbus jack-audio-connection-kit-devel`
 
-#### Optional, but recommended
+#### Qjackctl: Optional, but recommended
 
-[QjackCtl](https://qjackctl.sourceforge.io) is a utility to help you set up the Jack audio server (installed as part of the dependencies above):
+[QjackCtl](https://qjackctl.sourceforge.io) is a utility to help you set up the Jack audio server (installed as part of the dependencies above). Install it via 
 
 `sudo apt-get install qjackctl`
 
@@ -44,7 +44,7 @@ Now `cd` into the jamulus sources directory you downloaded (either with `git` or
 ```shell
 cd jamulus
 ```
-and compile the sources with the following commands (the last `make` may take several minutes to run):
+Now compile the sources with the following commands (the last `make` may take several minutes to run):
 
 ~~~
 qmake Jamulus.pro
@@ -54,7 +54,7 @@ sudo make install
 ~~~
 
 
-## Next, set up your sound card to work with Jamulus
+## Set up your sound card to work with Jamulus
 
 ### Configure Jack with QJackCtl
 Jamulus clients need [Jack](https://jackaudio.org/) to run, but you need to configure that first. The recommended method is to use `QjackCtl`. 
@@ -93,7 +93,7 @@ For detailed information on using Jamulus, please see the [help manual](https://
 
 ## To update your installation to a new release
 
-Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus) and repeat just the [compilation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.
+Download the new sources as per [Get Jamulus](Installation-for-Linux#get-jamulus-sources) and repeat just the [compilation instructions](Installation-for-Linux#compile-this-bad-boy) as if for a new installation above.
 
 ## Notes for geeks
 

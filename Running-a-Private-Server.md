@@ -4,23 +4,19 @@
 
 **_Please ensure you have read the [server overview](Running-a-Server)_** 
 
-This guide assumes you will be running a private server on your home network, but some of the issues here may also apply to those running on cloud hosts (eg Amazon EC2). 
+This guide assumes you will be running a private server on your home network, but some of the issues here may also apply to those running on cloud hosts (e.g. Amazon EC2). 
 
-It is also highly recommended to test your server in **public mode first** so as to narrow down any subsequent problems in private mode.
+It is highly recommended to test your server in **public mode first** so as to narrow down any subsequent problems in private mode.
 
 ## Operating a private server behind a home network router
-
 ### Port forwarding
-
-_(If you are curious about why you need to do this for private but not public servers, see [this footnote](#footnote-for-geeks).)_
+To run a private server, you need to setup port forwarding on your router. _(If you are curious about why you need to do this for private but not public servers, see [this footnote](#footnote-for-geeks).)_
 
 Normally, people from outside your home network cannot see things inside it. So if you want to operate a Jamulus server at home, you need to open a hole in your router to let Jamulus clients connect to it. 
 
-**The default port for the current version of the Jamulus software is UDP (not TCP) port 22124.**
+**The default port for the current version of Jamulus is UDP (not TCP) port 22124.**
 
-The exact setup of port forwarding differs for every router.
-
-Here's an example of the port forwarding settings in a Linksys router:
+The exact setup of port forwarding differs for every router. Here's an example of the port forwarding settings in a Linksys router:
 
 ![Linksys screenshot](https://llcon.sourceforge.io/images/Linksysportforwarding.jpg)
 

@@ -20,7 +20,7 @@ Normally, people from outside your home network cannot see things inside it. So 
 
 Here's an example of the port forwarding settings in a Linksys router:
 
-![Linksys screenshot](http://llcon.sourceforge.net/images/Linksysportforwarding.jpg)
+![Linksys screenshot](https://llcon.sourceforge.io/images/Linksysportforwarding.jpg)
 
 See also [portforward.com](https://portforward.com).
 

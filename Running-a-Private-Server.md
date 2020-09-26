@@ -24,7 +24,7 @@ Here's an example of the port forwarding settings in a Linksys router:
 
 See also [portforward.com](https://portforward.com).
 
-Once you have your router set up, you can get your external (WAN) IP address [using Google](https://www.google.com/search?q=what+is+my+ip). Give this address to your friends so they can connect to your server (_but see also the note on dynamic DNS below_).
+Once you have your router set up, you can get your external (WAN) IP address [using Google](https://www.google.com/search?q=what+is+my+ip). Give this address to your friends so they can connect to your server (_but see also the note on dynamic DNS below_). You yourself connect to your own computer, since your computer runs the server. Therefore you (and only you) need to connect to `127.0.0.1`.
 
 ### Points to note
 

@@ -2,15 +2,11 @@
 
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Windows installation
 
-You want to run Jamulus on Windows? To install the client and server follow these instructions.
+1. **Download and install an ASIO Driver**. It is recommended to use a sound card/interface with a native ASIO driver. If you don't have one, install [this free ASIO driver (ASIO4All)](http://www.asio4all.org) **before** installing Jamulus.
 
-1. Download and install an ASIO Driver. It is recommended to use a sound card with a native ASIO driver. If you don't have one, install [this free ASIO driver (ASIO4All)](http://www.asio4all.org) **before** installing Jamulus.
+1. **Afterwards [download and run the Jamulus Windows installer](https://sourceforge.net/projects/llcon/files/)**. If you get a warning notice, click on "More info" and "Run anyway" to install Jamulus. 
 
-2. **Afterwards** [download and run the Jamulus Windows installer](https://sourceforge.net/projects/llcon/files/)
-
-3. If you get a warning notice, click on "More info" and "Run anyway" to install Jamulus. 
-
-4. When you're done, have a look at how to setup ASIO4All (scroll down) if you you're using that, and afterwards at [Hardware Setup](Hardware-Setup).
+1. **Setup your sound card**. When you're done, have a look at how to setup ASIO4All if you you're using that (scroll down), and afterwards at [Hardware Setup](Hardware-Setup).
 
 You can also [compile your own binary](Compiling) if you feel so inclined. 
 
@@ -33,10 +29,10 @@ Headphones and speakers are often labeled as output and microphones as inputs.
 
 ### Having trouble with ASIO4All setup?
 
-Although ASIO4All might work out of the box, you might have problems with its setup.
+Although ASIO4All might work out of the box, you might also experience problems with its setup.
 
-If nothing works, first of all try to restart Jamulus and/or your PC.
-Afterwards try to setup the inputs/outputs again. Enabled and accessible inputs/outputs show a lit up on/off button and a play button. If you see a red cross or a yellow symbol, you might need to close other applications like your browser, Zoom, ...
+If nothing works, first of all try to **restart Jamulus and/or your PC**.
+Afterwards try to **setup the inputs/outputs again**. Enabled and accessible inputs/outputs show a lit up on/off button and a play button. If you see a red cross or a yellow symbol, you might need to close other applications like your browser, Zoom, ...
 
 Have a look at [this video](https://youtu.be/_GzOsitVgLI) from @trombonepizza which gives more detailed setup information on ASIO4All.
 

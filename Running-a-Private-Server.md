@@ -18,13 +18,15 @@ Normally, people from outside your home network cannot see things inside it. So 
 
 **The default port for the current version of the Jamulus software is UDP (not TCP) port 22124.**
 
+The exact setup of port forwarding differs for every router.
+
 Here's an example of the port forwarding settings in a Linksys router:
 
 ![Linksys screenshot](https://llcon.sourceforge.io/images/Linksysportforwarding.jpg)
 
-See also [portforward.com](https://portforward.com).
+For help see [portforward.com](https://portforward.com).
 
-Once you have your router set up, you can get your external (WAN) IP address [using Google](https://www.google.com/search?q=what+is+my+ip). Give this address to your friends so they can connect to your server (_but see also the note on dynamic DNS below_). You yourself have to connect to your own computer, since your computer runs the server. Therefore **only you** need to connect to `127.0.0.1`.
+Once you have your router set up, you can get your external (WAN) IP address e.g. by [using Google](https://www.google.com/search?q=what+is+my+ip). Give this address to your friends so they can connect to your server (_but see also the note on dynamic DNS below_). You yourself have to connect to your own computer instead, since your computer runs the server. Therefore **only you** need to connect to `127.0.0.1`.
 
 ### Points to note
 

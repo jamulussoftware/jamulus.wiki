@@ -41,7 +41,7 @@ You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.
 
 ## Compile this bad boy
 
-Now `cd` into the jamulus sources directory you downloaded (either with `git` or after [downloading the .zip](https://github.com/corrados/jamulus/releases/latest) file):
+Now `cd` into the jamulus sources directory you downloaded:
 
 ```shell
 cd jamulus

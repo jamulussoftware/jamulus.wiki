@@ -26,7 +26,7 @@ _The Chat Welcome Message appears to all users when they join the server (the ch
 
 If you do not check the "Make My Server Public", you will be running a private server and need to [read these instructions](Running-a-Private-Server).
 
-_If you want to run a client on the same machine you should connect the client to `127.0.0.1` for best performance. (Similarly, if you want to connect a client on another machine on your LAN, use the server's LAN IP address)._
+_If you want to **run a client on the same machine** you should **connect the client to `127.0.0.1`** for best performance. (Similarly, if you want to connect a client on another machine on your LAN, use the server's LAN IP address)._
 
 ### Recording
 

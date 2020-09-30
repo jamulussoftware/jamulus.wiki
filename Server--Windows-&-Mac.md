@@ -32,6 +32,8 @@ _If you want to **run a client on the same machine** you should **connect the cl
 
 Turn on server recording by first setting the Recording Directory in the Options tab. Recording starts once the first person connects to the server, and stops when the last person leaves. Use the "New Recording" button to create a new sub-directory in which the recordings will be stored. Note that Recordings are per track in [Audacity](https://www.audacityteam.org/) `.lof` format and [REAPER](https://en.wikipedia.org/wiki/REAPER) `.rpp`. Open the respective files to listen to them in those applications.
 
+_Note: When your server is recording, clients will display a message that recording is on._
+
 For headless servers: you can control the recording function [using these instructions](Server---Linux#controlling-recordings).
 
 

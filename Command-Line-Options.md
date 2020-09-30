@@ -36,7 +36,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -n |--nogui          | Disable GUI | (client and server) |
 |    -o |--serverinfo     | Server location details in the format (see also [QLocale](https://doc.qt.io/qt-5/qlocale.html#Country-enum)): <br/>`[name];[city];[[country as QLocale ID]]; ...` <br/>`[server1 address];[server1 name];[server1 city];[server1 country as QLocale ID]; ...` <br/>`[server2 address]; ...` | (first for any server; additional for central server only - [see note](Choosing-a-Server-Type#central).) |
 |    -p |--port           | Local UDP port number. Default is 22124 | (server only) |
-|    -R |--recording      | Include a writable path where the files should be stored (in quotes if appropriate). <br/>Recording stops when server stops (last person leaves). <br/>If the server receives a `SIGUSR1` signal during a recording, it will start a new recording. <br/>If the server receives a `SIGUSR2` signal, it will toggle recording enabled on/off. <br/>There are equivalent GUI controls. | (server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
+|    -R |--recording      | Include a writable path where the files should be stored (in quotes if appropriate). | (server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
 |       | --norecord      | Start recorder with recording disabled (3.5.11+) | (server only) |
 |    -s |--server         | Start in server mode | (server only) [See note](Choosing-a-Server-Type) |
 |    -t |--notranslation  | Disable translations | (client and server) |

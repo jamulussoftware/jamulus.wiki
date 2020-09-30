@@ -193,8 +193,6 @@ Now you can run these with the `service start` command, for example:
 
 You can see the result of these commands if you run `service jamulus status`, or by viewing the logs.
 
-_Note: When your server is recording, clients will display a message that recording is on._
-
 ### Viewing The Logs
 
 Jamulus will log to the system file if you left the `StandardOutput=journal` setting in the unit file. Logging to the system log is recommended, as the system will manage the log file for you, no need to come back and purge it later, or worry about filling up your disk space.

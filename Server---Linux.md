@@ -155,9 +155,9 @@ See also [Command Line Options](Command-Line-Options) for other parameters you c
 
 ### Controlling recordings
 
-If you plan on recording jam sessions with the `-R` [command line option](#Command-Line-Options), you can toggle the [recording function](Server--Windows-&-Mac#recording) on/off, or make a new recording directory while the server is running using the following unit files (your system will need to be using systemd). 
+When using the [recording function](Server--Windows-&-Mac#recording) with the `-R` [command line option](#Command-Line-Options), if the server receives a SIGUSR1 signal during a recording, it will start a new recording in a new directory. SIGUSR2 will toggle recording enabled on/off. 
 
-Simply create the following two `.service` files in `/etc/systemd/system`, calling them something appropriate (eg `newRecording-Jamulus-server.service`). 
+To send these signals (your system will need to be using systemd), create the following two `.service` files in `/etc/systemd/system`, calling them something appropriate (eg `newRecording-Jamulus-server.service`). 
 
 For turning recording on or off (depending on the current state):
 

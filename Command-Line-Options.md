@@ -30,7 +30,6 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -i |--inifile        | Initialization file name | (client (always) and server (with GUI)) |
 |    -j |--nojackconnect  | Disable auto Jack connections | (client only) |
 |    -l |--log            | Enable logging, set file name | (server only) |
-|    -L |--licence        | Show a CC license to be accepted on a new connection | (server only) |
 |    -m |--htmlstatus     | Enable HTML status file, set file name | (server only) |
 |    -M |--mutestream     | Starts Jamulus in muted state | (client only) |
 |    -n |--nogui          | Disable GUI | (client and server) |

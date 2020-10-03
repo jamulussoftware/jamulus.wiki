@@ -79,9 +79,7 @@ Configure Jack in `qjackctl` in Settings and do the following:
 
 ### Start Jamulus
 1. Open the command shell e.g. with Crtl-Alt-T and 
-1. execute the command `Jamulus` and you will start the Jamulus Client
-
-**Remark:** To run Jamulus, type `Jamulus` (with a capital J) on the command line. You should see the Jamulus client in a window.
+1. Execute the command `Jamulus` (with a capital 'J') and you will start the Jamulus Client
 
 Jamulus puts itself into `/usr/local/bin`. You can now delete the sources directory you compiled from. 
 

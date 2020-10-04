@@ -17,7 +17,7 @@ Trouble Shooting:
 * this was not the case before with the client. Without alteration of the version this problem was not there before with MacOSX.
 
 Bug Fixing Options:
-* (A) set a default device from available device (e.g. the first available or the stored device if accessible)
+* (A) set a default device from available sound devices (e.g. the first available or the stored device if accessible)
 * (B) if the connection is established replace the "try to connect" message by "empty Jamulus Room" if connection to Jamulus server was established properly-
 
 ### You all sound OK, but it's difficult to keep together

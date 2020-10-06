@@ -7,12 +7,12 @@
 ## Get Jamulus sources
 
 1. Open up a terminal window (command line - `CTRL+ALT+t` on Ubuntu and related distros)
-1. Download and unzip the sources for the [latest release](https://github.com/corrados/jamulus/releases/latest). 
+1. Download and unzip the sources for the latest release:
+~~~
+wget https://github.com/corrados/jamulus/archive/latest.tar.gz
+tar -xvf latest.tar.gz
+~~~
 
-If you wish, you can also clone the GitHub repo via `git`, or use this one-liner to get the latest release:
-~~~
-R=`curl -s https://api.github.com/repos/corrados/jamulus/releases/latest | grep -oP '"tag_name": "\K(.*)(?=")'` && wget https://github.com/corrados/jamulus/archive/$R.tar.gz && tar -xvf $R.tar.gz
-~~~
 
 ## Install dependencies
 
@@ -44,7 +44,7 @@ You may also wish to consider using a [low-latency kernel]( https://help.ubuntu.
 Now `cd` into the jamulus sources directory you downloaded:
 
 ```shell
-cd jamulus
+cd jamulus-latest
 ```
 Now compile the sources with the following commands (the last `make` may take several minutes to run):
 

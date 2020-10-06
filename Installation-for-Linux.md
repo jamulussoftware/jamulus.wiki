@@ -2,7 +2,11 @@
 
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Linux installation
 
-**Right now, we don't provide official packages for Jamulus, but you can use an [all-in-one script](Linux-Client-Install-Script) if you want. Meanwhile, compiling the sources is quite easy. You can also have a look at issue [#223](https://github.com/corrados/jamulus/issues/223) to see if your distribution provides a package.**
+**Right now, we don't provide official packages for Jamulus**
+
+There is a list of unofficial [packages for different distributions here](https://github.com/corrados/jamulus/issues/223#issue-619038918). You can also use an [all-in-one script](Linux-Client-Install-Script) if you want. 
+
+Meanwhile, compiling the sources is quite easy: 
 
 ## Get Jamulus sources
 

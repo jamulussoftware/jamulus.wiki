@@ -20,8 +20,7 @@ tar -xvf latest.tar.gz
 
 ## Install dependencies
 
-1. Update your package list (e.g. on Debian based distributions with `sudo apt-get update`).
-1. Install the dependent packages:
+First, update your package list (e.g. on Debian based distributions with `sudo apt-get update`).
 
 On **Ubuntu-based** distributions 18.04+, and on Debian 9 or 10:
 
@@ -35,7 +34,7 @@ On **Fedora**:
 
 `sudo dnf install qt5-qtdeclarative-devel jack-audio-connection-kit-dbus jack-audio-connection-kit-devel`
 
-#### Qjackctl: Optional, but recommended
+### Qjackctl: Optional, but recommended
 
 [QjackCtl](https://qjackctl.sourceforge.io) is a utility to help you set up the Jack audio server (installed as part of the dependencies above). Install it via e.g.
 

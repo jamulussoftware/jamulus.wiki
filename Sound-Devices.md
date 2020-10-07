@@ -40,9 +40,9 @@ This page lists hardware known to work or not work with Jamulus (although it may
 
 * Edirol FA-66 (Firewire) - good on Mac, Linux, and Windows [ASIO driver](https://www.roland.com/global/products/fa-66/downloads/)
 
-* Focusrite Scarlett interfaces (USB Audio) _Note: if you have issues with the buffer size going to 136 download the updated driver version `4.64.15.598` from [http://beta.focusrite.com/](http://beta.focusrite.com/)_
-
 * Focusrite Clarett 4Pre interface (Thunderbolt 2)
+
+* Focusrite Scarlett interfaces (USB Audio) _Note: if you have issues with the buffer size going to 136, download the updated driver version `4.64.15.598` from [http://beta.focusrite.com/](http://beta.focusrite.com/)_
 
 * HiFiBerry DAC +ADC (HAT). Virtually no jitters and the good latency (20 millseconds). No headphone amplifier, so you'll need one of those. I used a Rolls MX122 mini mixer. Tested using Raspberry Pi 4 running Raspberry Pi OS Buster, kernel version 4.19.
 

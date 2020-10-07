@@ -19,13 +19,11 @@ You can see all possible options your version supports by starting Jamulus with 
 
 | Short | Long name | `[...]` means optional parameter | |
 |-------|-----------|----------------------------------|-|
-|    -a |--servername     | Server name, required for HTML status (do not confuse with "[name]" in `-o`) | (server only) |
 |    -c |--connect        | Connect to given server address on startup, format `address[:port]` | (client only) |
 |    -d |--discononquit   | Disconnect all clients on quit | (server only) |
 |    -e |--centralserver  | Makes the server public. | (server only) [See note](Choosing-a-Server-Type#public). |
 |    -f |--listfilter     | Whitelist given IPs to register on serverlist of this server. | (central server only) [See note](Choosing-a-Server-Type#central). |
 |    -F |--fastupdate     | Use 64 samples frame size mode. Requires fast CPU to avoid dropouts, and more bandwidth if clients also connect with "Enable Small Network Buffers" option. | (server only) |
-|    -g |--pingservers    | Ping servers in list to keep NAT port open | (central server only) (And [see this note](Running-a-Private-Server#footnote-for-geeks) for why) |
 | -h,-? |--help           | This help text | (client and server) |
 |    -i |--inifile        | Initialization file name | (client (always) and server (with GUI)) |
 |    -j |--nojackconnect  | Disable auto Jack connections | (client only) |

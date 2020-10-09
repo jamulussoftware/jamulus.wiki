@@ -33,7 +33,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -n |--nogui          | Disable GUI | (client and server) |
 |    -o |--serverinfo     | Server location details in the format: <br/>`[name];[city];[[locale value]]` (see [values](https://doc.qt.io/qt-5/qlocale.html#Country-enum))| (public servers only) |
 |    -p |--port           | Local UDP port number. Default is 22124 | (server only) |
-|    -R |--recording      | Include a writable path where the files should be stored (in quotes if appropriate). | (server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
+|    -R |--recording      | Include a writable path where the files should be stored (in quotes if needed). | (server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
 |       | --norecord      | Start recorder with recording disabled | (server only) |
 |    -s |--server         | Start in server mode | (server only) [See note](Choosing-a-Server-Type) |
 |    -t |--notranslation  | Disable translations | (client and server) |

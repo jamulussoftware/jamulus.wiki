@@ -31,7 +31,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -m |--htmlstatus     | Enable HTML status file, set file name | (server only) |
 |    -M |--mutestream     | Starts Jamulus in muted state | (client only) |
 |    -n |--nogui          | Disable GUI | (client and server) |
-|    -o |--serverinfo     | Server location details in the format: <br/>`[name];[city];[[country as QLocale ID]]` (see [QLocale](https://doc.qt.io/qt-5/qlocale.html#Country-enum))| (public servers only) |
+|    -o |--serverinfo     | Server location details in the format: <br/>`[name];[city];[[locale value]]` (see [values](https://doc.qt.io/qt-5/qlocale.html#Country-enum))| (public servers only) |
 |    -p |--port           | Local UDP port number. Default is 22124 | (server only) |
 |    -R |--recording      | Include a writable path where the files should be stored (in quotes if appropriate). | (server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
 |       | --norecord      | Start recorder with recording disabled (3.5.11+) | (server only) |

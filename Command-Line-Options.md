@@ -22,7 +22,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -c |--connect        | Connect to given server address on startup, format `address[:port]` | (client only) |
 |    -d |--discononquit   | Disconnect all clients on quit | (server only) |
 |    -e |--centralserver  | Makes the server public. See also `-o`| (server only) [See note](Choosing-a-Server-Type#public). |
-|    -f |--listfilter     | Whitelist servers registering on the serverlist, format `ip address[;ip address]` | (central server only) [See note](Choosing-a-Server-Type#central). |
+|    -f |--listfilter     | Whitelist servers registering on the serverlist, format `ip address 1[;ip address 2]` | (central server only) [See note](Choosing-a-Server-Type#central). |
 |    -F |--fastupdate     | 64 samples frame size mode. Reduces latency if clients connect with "Enable Small Network Buffers" option. Requires faster CPU to avoid dropouts, and more bandwidth to enabled clients. | (server only) |
 | -h,-? |--help           | This help text | (client and server) |
 |    -i |--inifile        | Initialization file name | (client (always) and server (with GUI)) |
@@ -31,7 +31,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -m |--htmlstatus     | Enable HTML status file, set file name | (server only) |
 |    -M |--mutestream     | Starts Jamulus in muted state | (client only) |
 |    -n |--nogui          | Disable GUI | (client and server) |
-|    -o |--serverinfo     | Server location details in the format: <br/>`[name];[city];[[locale value]]` (see [values](https://doc.qt.io/qt-5/qlocale.html#Country-enum))| (public servers only) |
+|    -o |--serverinfo     | Server location details in the format: <br/>`[name];[city];[locale value]` (see [values](https://doc.qt.io/qt-5/qlocale.html#Country-enum))| (public servers only) |
 |    -p |--port           | Local UDP port number. Default is 22124 | (server only) |
 |    -R |--recording      | Include a writable path where the files should be stored (in quotes if needed). | (server only) See description in [Server Setup](Server--Windows-&-Mac#recording). |
 |       | --norecord      | Start recorder with recording disabled | (server only) |

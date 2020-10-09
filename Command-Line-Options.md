@@ -25,7 +25,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -f |--listfilter     | Whitelist servers registering on the serverlist, format `ip address 1[;ip address 2]` | (central server only) [See note](Choosing-a-Server-Type#central). |
 |    -F |--fastupdate     | 64 samples frame size mode. Reduces latency if clients connect with "Enable Small Network Buffers" option. Requires faster CPU to avoid dropouts, and more bandwidth to enabled clients. | (server only) |
 | -h,-? |--help           | This help text | (client and server) |
-|    -i |--inifile        | Initialization file name | (client (always) and server (with GUI)) |
+|    -i |--inifile        | Set location of initialization file (overrides default) | (client (always) and server (with GUI)) |
 |    -j |--nojackconnect  | Disable auto Jack connections | (client only) |
 |    -l |--log            | Enable logging, set file name | (server only) |
 |    -m |--htmlstatus     | Enable HTML status file, set file name | (server only) |

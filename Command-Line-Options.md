@@ -39,7 +39,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -t |--notranslation  | Disable translations | (client and server) |
 |    -T |--multithreading | Enable multithreading | (server only) |
 |    -u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50 | (server only) |
-|    -w |--welcomemessage | Welcome message on connect. Supports HTML and (inline) CSS formatting. It also accepts an external text file for more complex messages: eg: `./Jamulus -s -n -w /path/to/jamulusWelcome.txt` | (server only) |
+|    -w |--welcomemessage | Supports HTML and inline CSS formatting (in enclosing quotes), or path to external text file. | (server only) |
 |    -z |--startminimized | Start minimized | (server only) |
 |       |--ctrlmidich     | MIDI controller channel to listen on | (client only) see [Tips & Tricks](Tips,-Tricks-&-More) |
 |       |--clientname     | Window title and jack client name | (client only) |

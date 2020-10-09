@@ -47,7 +47,7 @@ To view servers listed by a custom central server, musicians must enter the addr
 
 Normal server operators can also register with your custom central server so their servers can show up in your server list by setting yours as their `--centralserver` option.
 
-To run a server as a central server, it should be configured with `--centralserver localhost` (that is, specify itself as the central server to query).  `--pingservers` is also required.
+To run a server as a central server, it should be configured with `--centralserver localhost` (that is, specify itself as the central server to query).
 
 If you want to control which servers can register with your central server, you can enable a whitelist with the `--listfilter` command line option. See the [command line options page](Command-Line-Options) for further information about this feature.
 

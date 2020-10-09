@@ -27,8 +27,8 @@ You can see all possible options your version supports by starting Jamulus with 
 | -h,-? |--help           | This help text | (client and server) |
 |    -i |--inifile        | Set location of initialization file (overrides default) | (client (always) and server (with GUI)) |
 |    -j |--nojackconnect  | Disable auto Jack connections | (client only) |
-|    -l |--log            | Enable logging, set file name | (server only) |
-|    -m |--htmlstatus     | Enable HTML status file, set file name | (server only) |
+|    -l |--log            | Enable logging, set path and file name | (server only) |
+|    -m |--htmlstatus     | Enable HTML status file, set path and file name | (server only) |
 |    -M |--mutestream     | Starts Jamulus in muted state | (client only) |
 |    -n |--nogui          | Disable GUI | (client and server) |
 |    -o |--serverinfo     | Server location details in the format: <br/>`[name];[city];[locale value]` (see [values](https://doc.qt.io/qt-5/qlocale.html#Country-enum))| (public servers only) |
@@ -39,7 +39,7 @@ You can see all possible options your version supports by starting Jamulus with 
 |    -t |--notranslation  | Disable translations | (client and server) |
 |    -T |--multithreading | Enable multithreading | (server only) |
 |    -u |--numchannels    | Maximum number of channels. Default is 10, maximum is 50 | (server only) |
-|    -w |--welcomemessage | Supports HTML and inline CSS formatting (in enclosing quotes), or set text file name. | (server only) |
+|    -w |--welcomemessage | Supports HTML and inline CSS formatting (in enclosing quotes), or set path to text file. | (server only) |
 |    -z |--startminimized | Start minimized | (server only) |
 |       |--ctrlmidich     | MIDI controller channel to listen on | (client only) see [Tips & Tricks](Tips,-Tricks-&-More) |
 |       |--clientname     | Window title and jack client name | (client only) |

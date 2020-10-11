@@ -40,8 +40,10 @@ Assume you have installed `qjackctrl` with your Jamulus installation. If not see
 3. **(Input Device/QJackCrtl)** before starting Jamulus start `qjackctrl` and go to settings of QJackControl. Select your input device e.g. Focusrite 2i2 for jamming with your guitar or for mircophone.
 4. **(Output Device/QJackCrtl)** if you want to listen with your headphones plugged in your Focusrite 2i2, then select also e.g. the Focusrite as output device. 
 5. **(Save Settings/QJackCrtl)** Save your setting with an appropriate name in settings so that you can reload the settings for your next Jamulus session. For next start replace step 3. and 4. by loading your Jack control setting for your audio inteface.
-6. Start Jamulus and connect to your own server or connect to public available servers for jamming with other musicians on the internet. 
+6. **(Start Jamulus)** Start Jamulus and connect to your own server or connect to public available servers for jamming with other musicians on the internet. 
 
+## Linux: Low Latency Kernels for Jamulus
+You might want to install Ubuntu Studio (URL: https://ubuntustudio.org/ ) it adds a second options in your boot menu for a low-latency kernel. The key of successful jamming is "low latency" between servers and connected Jamulus clients. If the underlying Linux system is started with a low-latency then it has a positive impact on latency for your Jamulus Sessions.
 
 ## Simple audio interface connection
 

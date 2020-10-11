@@ -48,8 +48,8 @@ Assume you have installed `qjackctrl` with your Jamulus installation. If not see
 ## Linux: Low Latency Kernels for Jamulus
 You might want to install Ubuntu Studio (URL: https://ubuntustudio.org/ ) it adds a second options in your boot menu for a low-latency kernel. The key of successful jamming is "low latency" between servers and connected Jamulus clients. If the underlying Linux system is started with a low-latency then it has a positive impact on latency for your Jamulus Sessions.
 
-## Simple audio interface connection
-
+## Windows: Audio interface connection - ASIO4All
+ 
 This is an example Windows client installation with audio device [Behringer U-CONTROL UCA202](https://www.amazon.com/Behringer-U-Phono-UFO202-Audiophile-Interface/dp/B002GHBYZ0).
 The following instructions might be similar with other audio devices.
 

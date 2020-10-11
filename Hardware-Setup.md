@@ -39,9 +39,11 @@ Assume you have installed `qjackctrl` with your Jamulus installation. If not see
 2. Plug in your instrument/microphone and headphones in your audio interface (e.g. Focusrite 2i2)
 3. **(Input Device/QJackCrtl)** before starting Jamulus start `qjackctrl` and go to settings of QJackControl. Select your input device e.g. Focusrite 2i2 for jamming with your guitar or for mircophone.
 4. **(Output Device/QJackCrtl)** if you want to listen with your headphones plugged in your Focusrite 2i2, then select also e.g. the Focusrite as output device. 
-5. **(Save Settings/QJackCrtl)** Save your setting with an appropriate name in settings so that you can reload the settings for your next Jamulus session. For next start replace step 3. and 4. by loading your Jack control setting for your audio interface (for other settings see [Linux QjackCtrl configuration](jksad)
-6. **(Restart QJackCrtl)** S
-7. **(Start Jamulus)** Start Jamulus and connect to your own server or connect to public available servers for jamming with other musicians on the internet. 
+5. **(Save Settings/QJackCrtl)** Save your setting with an appropriate name in settings so that you can reload the settings for your next Jamulus session. For next start replace step 3. and 4. by loading your Jack control setting for your audio interface, 
+   * set the Sample Rate to 48000 and 
+   * set the Frames/Period to 128 and Periods/Buffer at 2 at first
+6. **(Restart QJackCrtl)** Restart Jack-Server so that your hardware audio interface is properly set as recording/input device. 
+7. **(Start Jamulus)** Start Jamulus after the Jack-server was restarted, so that Jamulus will receive the input of your guitar of microphone from your USB audio interface. Then you can connect to your own server or connect to public available servers for jamming with other musicians on the internet. 
 
 ## Linux: Low Latency Kernels for Jamulus
 You might want to install Ubuntu Studio (URL: https://ubuntustudio.org/ ) it adds a second options in your boot menu for a low-latency kernel. The key of successful jamming is "low latency" between servers and connected Jamulus clients. If the underlying Linux system is started with a low-latency then it has a positive impact on latency for your Jamulus Sessions.

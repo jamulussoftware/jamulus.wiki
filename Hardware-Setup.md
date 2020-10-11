@@ -34,7 +34,7 @@ Setting up hardware usually burns down to 4 points, although each setup is diffe
 4. Connect to a Jamulus server and have fun!
 
 ## Hardware Setup for Linux Clients with QJackCtrl
-Assume you have installed `qjackctrl` with your Jamulus installation. If not see installation of `qjackctrl` with your package manager and your Linux-Distribution (the linux install script in the directory `/distribution` of this repository installs `qjackctrl` for you.
+Assume you have installed `qjackctrl` with your Jamulus installation. If not see installation of `qjackctrl` with your package manager and your Linux-Distribution (the linux install script in the directory [`/distributions/installscripts`](https://github.com/corrados/jamulus/tree/master/distributions/installscripts) of this repository installs `qjackctrl` for you. Otherwise Linux setup guide on this Wiki.
 1. **(Device Plugin)** Plug the interface into a USB port on your computer
 2. Plug in your instrument/microphone and headphones in your audio interface (e.g. Focusrite 2i2)
 3. **(Input Device/QJackCrtl)** before starting Jamulus start `qjackctrl` and go to settings of QJackControl. Select your input device e.g. Focusrite 2i2 for jamming with your guitar or for mircophone.

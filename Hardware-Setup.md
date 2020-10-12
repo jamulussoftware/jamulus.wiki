@@ -89,3 +89,5 @@ Please see the [Client Troubleshooting FAQ](Client-Troubleshooting)
 
 **Jamulus user [Andrew Evans](https://sourceforge.net/u/belvario/profile/)**: With bandmates all within one city (but spanning 2 ISPs) and achieving consistent 20ms ping time, running the server on a separate dedicated Windows machine and a client on a Macbook Pro. Remote players on Macbook Air. Everyone on wired Ethernet connections to their home router/gateways. We used WhatsApp video to see each other (with audio muted - it's funny to see how far behind the Whatsapp audio lags from Jamulus though!)
 
+**Messengers for visual connections:** There are different messenger for communication (Signal, Telegram or even SIP-Videotelephony). Keep in mind, that Wifi connection of the mobile devices might consume additional bandwidth for upstream and downstream for your DSL connection at home. If you have a data stream flatrate on your mobile device your might want swap from DSL connection of the mobile device via wifi to your mobile internet to reduce the amount of upstream and downstream traffic for your wired connection with Jamulus to the DSL router.
+

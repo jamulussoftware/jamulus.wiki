@@ -39,9 +39,7 @@ For headless servers: you can control the recording function [using these instru
 
 ### Other options
 
-<img width="625" alt="server-options" src="https://user-images.githubusercontent.com/4561747/87871034-1e199000-c9a5-11ea-8df2-7f71e90d41fb.png">
-
-If you show a [Creative Commons licence](https://creativecommons.org/licenses/by-nc-sa/4.0/), users will be unable to join the server until they agree to it.
+<img width="549" alt="jamulus-server" src="https://user-images.githubusercontent.com/4561747/95724775-accd3e80-0c6e-11eb-90ba-7131e9c15316.png">
 
 **Windows users** - If you want the server to start automatically on system start, enable the corresponding check box. 
 

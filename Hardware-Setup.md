@@ -37,9 +37,9 @@ Setting up hardware usually burns down to 4 points, although each setup is diffe
 Assume you have installed `qjackctrl` with your Jamulus installation. If not see installation of `qjackctrl` with your package manager and your Linux-Distribution (the linux install script in the directory [`/distributions/installscripts`](https://github.com/corrados/jamulus/tree/master/distributions/installscripts) of this repository installs `qjackctrl` for you. Otherwise Linux setup guide on this Wiki.
 1. **(Device Plugin)** Plug the interface into a USB port on your computer
 2. Plug in your instrument/microphone and headphones in your audio interface (e.g. Focusrite 2i2)
-3. **(Input Device/QJackCrtl)** before starting Jamulus start `qjackctrl` and go to settings of QJackControl. Select your input device e.g. Focusrite 2i2 for jamming with your guitar or for mircophone.
-4. **(Output Device/QJackCrtl)** if you want to listen with your headphones plugged in your Focusrite 2i2, then select also e.g. the Focusrite as output device. 
-5. **(Save Settings/QJackCrtl)** Save your setting with an appropriate name in settings so that you can reload the settings for your next Jamulus session. For next start replace step 3. and 4. by loading your Jack control setting for your audio interface, 
+3. **(Input Device/QJackControl)** before starting Jamulus start QJackControl e.g. with `qjackctl` from shell and go to settings of QJackControl. Select your input device e.g. Focusrite 2i2 for jamming with your guitar or for mircophone.
+4. **(Output Device/QJackControl)** if you want to listen with your headphones plugged in your Focusrite 2i2, then select also e.g. the Focusrite as output device. 
+5. **(Save Settings/QJackControl)** Save your setting with an appropriate name in settings so that you can reload the settings for your next Jamulus session. For next start replace step 3. and 4. by loading your Jack control setting for your audio interface, 
    * set the Sample Rate to 48000 and 
    * set the Frames/Period to 128 and Periods/Buffer at 2 at first
 6. **(Restart QJackCrtl)** Restart Jack-Server so that your hardware audio interface is properly set as recording/input device. 

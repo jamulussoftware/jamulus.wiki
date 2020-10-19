@@ -17,4 +17,4 @@ Now we look an the workflow to use the whole infrastructure in Jamulus.
 
 In general `QJackCtrl` is used similar operations like for plugging in instruments in mixer and the mixer into an amplifier and the amplifier again to the speakers. Have fun with your other OpenSource synths like QSynth, [ZynAddSubFX](https://sourceforge.net/projects/zynaddsubfx/) than can be installed on your Linux system and/or used within LMMS.
 
-Have fun playing you synth within Jamulus.
+Have fun playing your synth within Jamulus.

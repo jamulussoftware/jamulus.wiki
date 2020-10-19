@@ -12,7 +12,9 @@ Example setups can be found further down this page.
 
 ## Compatible hardware
 
-Success with Jamulus is partially dependent on the quality of your audio device / sound card. Some built-in sound cards will not have low enough latency, or good enough hardware, to work properly. Please see this list of [known good hardware](Sound-Devices).
+Hardware can be connected in two different ways. 
+* **(Sound Connection)** With a sound connection you mainly connect a guitar, a microphone, a keyboard audio out into the soundcard. Success with Jamulus is partially dependent on the quality of your audio device / sound card. Some built-in sound cards will not have low enough latency, or good enough hardware, to work properly. Please see this list of [known good hardware](Sound-Devices).
+* **(MIDI Connection)** With a MIDI connection a synthesizer on your computer (Linux, Windows, MacOSX) generated the sound and MIDI controller defines, which tone is plaxed. If you want to use a digital synth on your computer (e.g. OpenSource Hammond Synthesizer) with a MIDI keyboard or a MIDI USB controller see [tutorial for digital synth](--)
 
 ## Points to note about inputs
 

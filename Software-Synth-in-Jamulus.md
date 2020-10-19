@@ -11,4 +11,4 @@ First of all we explain a few basic concepts on Linux to use MIDI and Audio toge
 * Jamulus connects to JACK.
 
 Now we look an the workflow to use the whole infrastructure in Jamulus.
-* Use the install script for Jamulus on Linux or install Jamulus with the manual in the wiki.
+* Use the [install script](-) for Jamulus on Linux or [install Jamulus with the manual in the wiki](https://github.com/corrados/jamulus/wiki/Installation-for-Linux).

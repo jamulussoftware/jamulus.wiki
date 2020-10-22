@@ -4,7 +4,7 @@
 
 ## General info
 
-**For the Jamulus software to run stable it is recommended to use a PC with at least 1.5GHz CPU frequency.**
+**For Jamulus to run stable it is recommended to use a PC with at least 1.5GHz CPU frequency.**
 
 **Windows users**: You need to install an ASIO driver. A sound card with a native ASIO driver is recommended but if your sound card doesn't provide one, try using this [free ASIO driver (ASIO4All)](http://www.asio4all.org) instead. To setup ASIO4All, have a look at this [basic setup guide](https://github.com/corrados/jamulus/wiki/Installation-for-Windows#setting-up-asio4all).
 

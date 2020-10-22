@@ -8,24 +8,6 @@
 
 **Windows users**: You need to install an ASIO driver. If you haven't installed one yet, please do so. Best use a sound card with a native ASIO driver to ensure the lowest possible latencies. If your sound card doesn't provide one, try using this [free ASIO driver (ASIO4All)](http://www.asio4all.org) instead. To setup ASIO4All, have a look at this [basic setup guide](https://github.com/corrados/jamulus/wiki/Installation-for-Windows#setting-up-asio4all).
 
-Example setups can be found further down this page.
-
-## Compatible hardware
-
-Hardware can be connected in two different ways. 
-* **(Sound Connection)** With a sound connection you mainly connect a guitar, a microphone, a keyboard audio out into the soundcard. Success with Jamulus is partially dependent on the quality of your audio device / sound card. Some built-in sound cards will not have low enough latency, or good enough hardware, to work properly. Please see this list of [known good hardware](Sound-Devices).
-* **([MIDI Connection](https://github.com/corrados/jamulus/wiki/Software-Synth-in-Jamulus))** With a MIDI USB connection to your computer and a synthesizer on your computer (Linux, Windows, MacOSX), that generates the sound and MIDI key events you can .controller defines, which tone is plaxed. If you want to use a digital synth on your computer (e.g. OpenSource Hammond Synthesizer) with a MIDI keyboard or a MIDI USB controller see [tutorial for digital synth](https://github.com/corrados/jamulus/wiki/Software-Synth-in-Jamulus).
-
-## Points to note about inputs
-
-- If you want to connect 2 or more sources (eg voice + synth + guitar), it is important to note that Jamulus currently handles only input 2 channels (L/R). So the hardware being used must provide a mixed-down stereo output to Jamulus.
-- Audio interfaces generally output a mixed signal on their analog output, but separate signals (1 per source) on their digital output (USB/Firewire/Thunderbolt).
-- Mixers generally only output mixed-down signals on their analog output.
-- Mixers with USB/Firewire/Thunderbolt generally output mixed-down signal on their **analog** output AND separate signals only (no mixed-down signal) on their **digital** output.
-- A few Mixers with USB/Firewire/Thunderbolt will either send **only** a mixed down signal to the **digital** output (small/budget mixers), or else also ADD a stereo mix-down signal to the separate signals on the digital output.
-
-_(Thanks to [pcar75](https://github.com/pcar75) for this information)_
-
 # Example Setups
 
 Setting up hardware usually burns down to 4 points, although each setup is different.
@@ -72,6 +54,16 @@ Refer to the Linux [client install guide](https://github.com/corrados/jamulus/wi
 ## Linux: Low Latency Kernels for Jamulus
 You might want to install Ubuntu Studio (URL: https://ubuntustudio.org/ ) it adds a second options in your boot menu for a low-latency kernel. The key of successful jamming is "low latency" between servers and connected Jamulus clients. If the underlying Linux system is started with a low-latency then it has a positive impact on latency for your Jamulus Sessions.
 
+
+## Points to note about inputs
+
+- If you want to connect 2 or more sources (eg voice + synth + guitar), it is important to note that Jamulus currently handles only input 2 channels (L/R). So the hardware being used must provide a mixed-down stereo output to Jamulus.
+- Audio interfaces generally output a mixed signal on their analog output, but separate signals (1 per source) on their digital output (USB/Firewire/Thunderbolt).
+- Mixers generally only output mixed-down signals on their analog output.
+- Mixers with USB/Firewire/Thunderbolt generally output mixed-down signal on their **analog** output AND separate signals only (no mixed-down signal) on their **digital** output.
+- A few Mixers with USB/Firewire/Thunderbolt will either send **only** a mixed down signal to the **digital** output (small/budget mixers), or else also ADD a stereo mix-down signal to the separate signals on the digital output.
+
+_(Thanks to [pcar75](https://github.com/pcar75) for this information)_
 
 
 

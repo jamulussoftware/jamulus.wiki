@@ -2,7 +2,7 @@
 
 **This is the home of the official documentation for Jamulus.**
 
-
+**We are currently migrating this wiki**
 
 ![Homepage picture](https://github.com/corrados/jamulus/blob/master/src/res/homepage/jamulusbannersmall.png)
 

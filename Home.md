@@ -1,8 +1,6 @@
 ( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Home) )
 
-**This is the home of the official documentation for Jamulus.**
-
-**We are currently migrating this wiki**
+**October 2020: We've moved! https://www.jamulus.io/** 
 
 ![Homepage picture](https://github.com/corrados/jamulus/blob/master/src/res/homepage/jamulusbannersmall.png)
 

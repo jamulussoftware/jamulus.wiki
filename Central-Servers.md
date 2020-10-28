@@ -2,7 +2,7 @@
 
 [Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
 
-October 2020: This page has now moved to:
+# October 2020: This page has now moved:
 
-https://jamulus.io/wiki/Central-Servers
+### https://jamulus.io/wiki/Central-Servers
 

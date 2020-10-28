@@ -1,34 +1,25 @@
-| [![en](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](Home) | [![es](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/es.png)](https://github.com/diegodlh/jamulus-es/wiki/Home) |
-|---|---|
+## Using Jamulus
 
-***
+> #### [Getting Started](https://jamulus.io/wiki/Getting-Started)	
 
-## Client
+> #### [Windows](https://jamulus.io/wiki/Installation-for-Windows)
 
-> #### [Getting Started](Getting-Started)	
+> #### [Macintosh](https://jamulus.io/wiki/Installation-for-Macintosh)
 
-> #### [Hardware Setup](Hardware-Setup)
+> #### [Linux](https://jamulus.io/wiki/Installation-for-Linux)
 
-> #### [Troubleshooting](Client-Troubleshooting)
+> #### [Software Manual](https://jamulus.io/wiki/Software-Manual)
 
-## Server
-
-> #### [Running a Server](Running-a-Server)
-
-> #### [Server Types](Choosing-a-Server-Type)
-
-> #### [Run a Private Server](Running-a-Private-Server)
-
-> #### [Troubleshooting](Server-Troubleshooting)
+> #### [Troubleshooting](https://jamulus.io/wiki/Client-Troubleshooting)
 
 ## More
 
-> #### [Configuration](Command-Line-Options) 
+> #### [Running a Server](https://jamulus.io/wiki/Running-a-Server)
 
-> #### [Tips & Tricks](Tips,-Tricks-&-More)
+> #### [Configuration](https://jamulus.io/wiki/Command-Line-Options)
 
-> #### [Compiling](Compiling)
+> #### [Tips & Tricks](https://jamulus.io/wiki/Tips-Tricks-More)
 
-> #### [Demos](Demos)
+> #### [Demos](https://jamulus.io/wiki/Demos)
 
-> #### [Privacy Statement](Privacy-Statement)
+> #### [Privacy Statement](https://jamulus.io/wiki/Privacy-Statement)

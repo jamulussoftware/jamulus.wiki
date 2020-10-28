@@ -8,7 +8,7 @@
 
 Please use the download link below.
 
-_(The help page you requested [has moved here](Getting-Started))_
+_(The help page you requested [has moved here](https://jamulus.io/wiki/Getting-Started))_
 
 
 

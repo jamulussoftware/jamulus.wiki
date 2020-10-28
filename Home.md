@@ -1,6 +1,6 @@
 ( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Home) )
 
-**October 2020: We've moved! https://www.jamulus.io/** 
+**October 2020: We've moved! https://jamulus.io/** 
 
 ![Homepage picture](https://github.com/corrados/jamulus/blob/master/src/res/homepage/jamulusbannersmall.png)
 

@@ -1,11 +1,12 @@
-( en | [es](https://github.com/diegodlh/jamulus-es/wiki/Central-Servers) )
 
-[Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
+_October 2020_
 
-# This page has now moved!
+![moved](https://user-images.githubusercontent.com/4561747/97482275-de702600-194d-11eb-817b-e804772f4aff.jpg)
+
 
 ### https://jamulus.io/wiki/Central-Servers
 
+[Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
 
-_October 2020_
+
 

@@ -2,7 +2,6 @@
 
 **October 2020: We've moved to [Jamulus.io](https://jamulus.io/)!** 
 
-![Homepage picture](https://github.com/corrados/jamulus/blob/master/src/res/homepage/jamulusbannersmall.png)
 
 # To get playing with Jamulus - [START HERE](https://jamulus.io/wiki/Getting-Started)
 

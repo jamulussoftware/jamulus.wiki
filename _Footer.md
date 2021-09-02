@@ -6,9 +6,9 @@ For Windows, Macintosh and Linux
 
 * ### Get detailed help with the [Jamulus Help Manual](https://jamulus.io/wiki/Software-Manual)
 
-* ### Got a question or problem not covered here? Try the [discussions forums](https://github.com/jamulussoftware/jamulus/discussions)
+* ### Got a question or problem not covered here? Have a feature request? Try the [discussions forums](https://github.com/jamulussoftware/jamulus/discussions)
 
-* ### Found a bug or have a feature request? Please post these to [Github Issues](https://github.com/corrados/jamulus/issues)
+* ### Found a bug? Please post these to [Github Issues](https://github.com/corrados/jamulus/issues)
 
 ## Tell Us About Jamulus!
 
